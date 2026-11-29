@@ -1,19 +1,19 @@
 {
   "schema_version": 3,
-  "updated_at": "2026-11-28T18:25:03Z",
+  "updated_at": "2026-11-29T09:55:22Z",
   "summary": {
     "checked": 305,
-    "succeeded": 273,
-    "failed": 32,
-    "entries_seen": 119924,
+    "succeeded": 272,
+    "failed": 33,
+    "entries_seen": 120191,
     "entries_kept": 671
   },
   "current_run": {
-    "checked": 298,
-    "succeeded": 266,
-    "failed": 32,
-    "entries_seen": 119535,
-    "entries_kept": 645
+    "checked": 7,
+    "succeeded": 6,
+    "failed": 1,
+    "entries_seen": 656,
+    "entries_kept": 26
   },
   "coverage_summary": {
     "registered": 305,
@@ -137,8 +137,8 @@
       "detail": "",
       "entries_seen": 36,
       "entries_kept": 8,
-      "elapsed_seconds": 0.17,
-      "last_checked_at": "2026-11-22T09:26:32Z"
+      "elapsed_seconds": 0.59,
+      "last_checked_at": "2026-11-29T09:55:22Z"
     },
     {
       "name": "MIT Technology Review",
@@ -1500,12 +1500,12 @@
       "topic_tags": [
         "Fusion Energy"
       ],
-      "status": "ok",
-      "detail": "",
-      "entries_seen": 10,
-      "entries_kept": 2,
-      "elapsed_seconds": 0.83,
-      "last_checked_at": "2026-11-22T09:26:32Z"
+      "status": "error",
+      "detail": "HTTPError: 415 Client Error: Unsupported Media Type for url: https://www.fusionindustryassociation.org/feed/",
+      "entries_seen": 0,
+      "entries_kept": 0,
+      "elapsed_seconds": 0.21,
+      "last_checked_at": "2026-11-29T09:55:22Z"
     },
     {
       "name": "Japan Cabinet Office STI Strategy",
@@ -2279,8 +2279,8 @@
       "detail": "",
       "entries_seen": 40,
       "entries_kept": 8,
-      "elapsed_seconds": 1.36,
-      "last_checked_at": "2026-11-22T09:26:32Z"
+      "elapsed_seconds": 1.17,
+      "last_checked_at": "2026-11-29T09:55:22Z"
     },
     {
       "name": "AAAI Proceedings",
@@ -2296,11 +2296,11 @@
         "Robotics"
       ],
       "status": "ok",
-      "detail": "official listing through Jina; original publisher URLs retained; detail_pages=0",
-      "entries_seen": 2,
+      "detail": "official listing through Jina; original publisher URLs retained; detail_pages=6",
+      "entries_seen": 278,
       "entries_kept": 0,
-      "elapsed_seconds": 0.72,
-      "last_checked_at": "2026-11-22T09:26:32Z"
+      "elapsed_seconds": 21.56,
+      "last_checked_at": "2026-11-29T09:55:22Z"
     },
     {
       "name": "日本人工知能学会",
@@ -2318,9 +2318,9 @@
       "status": "ok",
       "detail": "",
       "entries_seen": 10,
-      "entries_kept": 0,
-      "elapsed_seconds": 3.96,
-      "last_checked_at": "2026-11-22T09:26:32Z"
+      "entries_kept": 1,
+      "elapsed_seconds": 4.11,
+      "last_checked_at": "2026-11-29T09:55:22Z"
     },
     {
       "name": "3GPP",
@@ -2612,10 +2612,10 @@
       ],
       "status": "ok",
       "detail": "official frontend JSON API",
-      "entries_seen": 225,
-      "entries_kept": 0,
-      "elapsed_seconds": 0.54,
-      "last_checked_at": "2026-11-22T09:26:32Z"
+      "entries_seen": 226,
+      "entries_kept": 1,
+      "elapsed_seconds": 0.53,
+      "last_checked_at": "2026-11-29T09:55:22Z"
     },
     {
       "name": "TAE Technologies",
@@ -5520,8 +5520,8 @@
       "detail": "",
       "entries_seen": 66,
       "entries_kept": 8,
-      "elapsed_seconds": 1.78,
-      "last_checked_at": "2026-11-22T09:26:32Z"
+      "elapsed_seconds": 2.08,
+      "last_checked_at": "2026-11-29T09:55:22Z"
     },
     {
       "name": "Reuters Technology & Science",

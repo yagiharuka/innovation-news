@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "updated_at": "2026-11-28T18:56:19Z",
-  "updated_at_jst": "2026-11-29T03:56:19+09:00",
+  "updated_at": "2026-11-29T09:55:22Z",
+  "updated_at_jst": "2026-11-29T18:55:22+09:00",
   "source_policy": "Government, official company, established policy institute, major or specialist media, leading scientific publications, and clearly labeled scholarly records from OpenAlex, arXiv, and official scholarly endpoints.",
   "history_windows": {
     "innovation_policy_days": 365,
@@ -4181,6 +4181,40 @@
       "status": "New"
     },
     {
+      "id": "174a4a02a9a26180f97be010",
+      "published_at": "2026-11-25T18:58:56Z",
+      "collected_at_jst": "2026-11-29T18:55:22+09:00",
+      "region": "Global",
+      "country": "Global",
+      "topics": [
+        "Robotics"
+      ],
+      "article_frames": [
+        "Technology Innovation"
+      ],
+      "innovation_policy": false,
+      "policy_areas": [],
+      "policy_relevance": 0,
+      "source_type": "Preprint",
+      "source": "arXiv",
+      "organization": "Cornell University",
+      "academic_kind": "Preprint",
+      "review_status": "Not peer reviewed",
+      "venue": "",
+      "doi": "",
+      "citation_count": 0,
+      "discovery_method": "feed",
+      "collection_mode": "Weekly",
+      "title": "海洋ロボット向け実データ連動シミュレーション基盤とベンチマーク",
+      "title_original": "One Ocean, Many Tasks: A Data-Grounded Simulation Suite and Benchmark for Marine Robotics",
+      "summary": "海底地形と実データに基づく海流・潮汐を統合した海洋ロボット向けシミュレーション環境「OneOcean」を開発した。航行、定点保持、パイプライン検査など複数タスクで評価するベンチマークを定義する。",
+      "summary_original": "Simulation is essential for marine robotics, yet existing platforms often trade off between visually realistic worlds, high-throughput experimentation, and ocean-condition realism grounded in real data. We present OneOcean, a data-grounded simulation suite and benchmark built around a unified spatiotemporal ocean-environment product that harmonizes bathymetry with data-driven currents and tides, with optional pollution fields for cleanup-related evaluation. On top of this environment representation, OneOcean defines a task ladder spanning navigation and station-keeping under currents, waypoint and route following, depth-profile tracking, area scanning, pipeline inspection, and multi-agent c…",
+      "summary_language": "ja",
+      "url": "https://arxiv.org/abs/2611.34925v1",
+      "first_seen": "2026-11-29T18:55:22+09:00",
+      "status": "New"
+    },
+    {
       "id": "7c97fbafecff71b74df43fbf",
       "published_at": "2026-11-25T18:24:42Z",
       "collected_at_jst": "2026-11-26T08:16:07+09:00",
@@ -5959,6 +5993,74 @@
       "summary_language": "ja",
       "url": "https://eetimes.itmedia.co.jp/ee/articles/2611/25/news030.html",
       "first_seen": "2026-11-26T08:16:07+09:00",
+      "status": "New"
+    },
+    {
+      "id": "0960e3fd231a8f5113475764",
+      "published_at": "2026-11-25T00:00:00Z",
+      "collected_at_jst": "2026-11-29T18:55:22+09:00",
+      "region": "Global",
+      "country": "Global",
+      "topics": [
+        "Quantum"
+      ],
+      "article_frames": [
+        "Technology Innovation"
+      ],
+      "innovation_policy": false,
+      "policy_areas": [],
+      "policy_relevance": 0,
+      "source_type": "Preprint",
+      "source": "Research Square",
+      "organization": "None",
+      "academic_kind": "Preprint",
+      "review_status": "Not peer reviewed",
+      "venue": "Research Square",
+      "doi": "https://doi.org/10.21203/rs.3.rs-10145993/v1",
+      "citation_count": 2,
+      "discovery_method": "OpenAlex",
+      "collection_mode": "Weekly",
+      "title": "都市圏量子ネットワーク向け損失耐性量子位置検証を実証",
+      "title_original": "Loss-Tolerant Quantum Position Verification for Metropolitan Area Networks",
+      "summary": "量子複製不可能性と非シグナリング原理を利用する損失耐性量子位置検証プロトコルを提案し、商用部品で実験実証した。単一の量子検証ノードで位置を認証し、将来のリアルタイム化への道筋を示す。",
+      "summary_original": "OpenAlex research topics: Quantum Information and Cryptography; Quantum Computing Algorithms and Architecture; Cryptography and Data Security; loss tolerance; quantum random oracle model; no-signaling; no-cloning theorem; quantum cryptography; commercial off-the-shelf hardware",
+      "summary_language": "ja",
+      "url": "https://doi.org/10.21203/rs.3.rs-10145993/v1",
+      "first_seen": "2026-11-29T18:55:22+09:00",
+      "status": "New"
+    },
+    {
+      "id": "fc386c93d2a338c01bc557ff",
+      "published_at": "2026-11-25T00:00:00Z",
+      "collected_at_jst": "2026-11-29T18:55:22+09:00",
+      "region": "Global",
+      "country": "Global",
+      "topics": [
+        "Fusion Energy"
+      ],
+      "article_frames": [
+        "Technology Innovation"
+      ],
+      "innovation_policy": false,
+      "policy_areas": [],
+      "policy_relevance": 0,
+      "source_type": "Preprint",
+      "source": "arXiv",
+      "organization": "arXiv",
+      "academic_kind": "Preprint",
+      "review_status": "Not peer reviewed",
+      "venue": "arXiv",
+      "doi": "https://doi.org/10.48550/arxiv.2611.34717",
+      "citation_count": 0,
+      "discovery_method": "OpenAlex",
+      "collection_mode": "Weekly",
+      "title": "トカマク離脱ダイバータプラズマの2次元流体モデルを実装",
+      "title_original": "A 2D fluid model in BOUT++/Hermes-3 for simulating detached divertor plasmas in tokamaks",
+      "summary": "BOUT++/Hermes-3に中性粒子相互作用と窒素不純物放射を含む2次元流体モデルを実装し、DIII-D実験条件で離脱プラズマを解析した。改良したソルバーは従来構成に比べ約5倍高速化した。",
+      "summary_original": "OpenAlex research topics: Magnetic confinement fusion research; Fusion and Plasma Physics Studies; Fusion materials and technologies; divertor detachment; tokamak; two-dimensional hydrodynamic model; BOUT++; plasma-neutral interactions; ILU preconditioner; low-rank compression; cross-field transport; electron energy balance",
+      "summary_language": "ja",
+      "url": "https://doi.org/10.48550/arxiv.2611.34717",
+      "first_seen": "2026-11-29T18:55:22+09:00",
       "status": "New"
     },
     {
@@ -10579,6 +10681,40 @@
       "summary_language": "ja",
       "url": "https://www.scmp.com/tech/big-tech/article/3375363/chinas-memory-chipmakers-are-catching-industry-leaders-what-happens-when-they-do",
       "first_seen": "2026-11-24T09:18:29+09:00",
+      "status": "New"
+    },
+    {
+      "id": "f2e2a26b1071f2f249598f4c",
+      "published_at": "2026-11-23T00:00:00Z",
+      "collected_at_jst": "2026-11-29T18:55:22+09:00",
+      "region": "Global",
+      "country": "Global",
+      "topics": [
+        "Semiconductors & Telecom"
+      ],
+      "article_frames": [
+        "Technology Innovation"
+      ],
+      "innovation_policy": false,
+      "policy_areas": [],
+      "policy_relevance": 0,
+      "source_type": "Preprint",
+      "source": "arXiv",
+      "organization": "arXiv",
+      "academic_kind": "Preprint",
+      "review_status": "Not peer reviewed",
+      "venue": "arXiv",
+      "doi": "https://doi.org/10.48550/arxiv.2611.30266",
+      "citation_count": 0,
+      "discovery_method": "OpenAlex",
+      "collection_mode": "Weekly",
+      "title": "精密加工光ファイバー内で伝送と演算を同時実行",
+      "title_original": "Computation in flight through precision-processed optical fiber",
+      "summary": "弱いファイバーブラッググレーティングを分散配置し、光信号の反射・遅延・蓄積によって伝送中に畳み込み演算を行う受動モジュールを提案。1440m実装でMNIST分類精度87.90%、推定288 GOPSを達成した。",
+      "summary_original": "OpenAlex research topics: Neural Networks and Reservoir Computing; Advanced Photonic Communication Systems; Advanced Fiber Optic Sensors; optical computing; fiber Bragg grating; convolutional neural networks; wavelength division multiplexing; quantization-aware training; sharpness-aware minimization; optical signal processing",
+      "summary_language": "ja",
+      "url": "https://doi.org/10.48550/arxiv.2611.30266",
+      "first_seen": "2026-11-29T18:55:22+09:00",
       "status": "New"
     },
     {
@@ -86004,143 +86140,6 @@
       "summary_original": "Basel, 21 October 2026 - Roche (SIX: RO, ROP; OTCQX: RHHBY) announced today new Phase III data for investigational fenebrutinib in multiple sclerosis (MS), demonstrating reduced markers of chronic brain inflammation as well as more comprehensive disease control versus active comparators. 1-3 These findings, alongside new Ocrevus® (ocrelizumab) and Enspryng®… “Addressing long-term disability progression to preserve people’s independence remains a critical challenge in neuroinflammatory diseases, and particularly in multiple sclerosis,” said Levi Garraway, M.D., Ph.D., Roche’s Chief Medical Officer and Head of Global Product Development. “Our recent data indicate that fenebrutinib can inhibit…",
       "summary_language": "ja",
       "url": "https://www.roche.com/media/releases/med-cor-2026-10-21",
-      "first_seen": "2026-10-22T06:41:49+09:00",
-      "status": "New"
-    },
-    {
-      "id": "df5ea80c5d6cddd88cc755dd",
-      "published_at": "2026-10-21T00:00:00Z",
-      "collected_at_jst": "2026-10-22T06:41:49+09:00",
-      "region": "Global",
-      "country": "United States",
-      "topics": [
-        "Artificial Intelligence"
-      ],
-      "article_frames": [
-        "Technology Innovation"
-      ],
-      "innovation_policy": false,
-      "policy_areas": [],
-      "policy_relevance": 0,
-      "source_type": "Major Media",
-      "source": "EE Times",
-      "organization": "EE Times",
-      "academic_kind": "News & Official Release",
-      "review_status": "",
-      "venue": "",
-      "doi": "",
-      "citation_count": 0,
-      "discovery_method": "Official publisher listing via Jina reader; original URL retained",
-      "collection_mode": "Daily",
-      "title": "チップ設計AIのベンチマークは機能正確性を超える必要",
-      "title_original": "![Image 90: Precision Timing Special Report",
-      "summary": "チップ設計に用いるAIについて、評価ベンチマークは単なる機能的正確性にとどまらず、より広い性能評価を行う必要があると論じる。",
-      "summary_original": "Beyond Functional Correctness](https://www.eetimes.com/why-chip-design-ai-benchmarks-must-go-beyond-functional-correctness/ \"Why Chip Design AI Benchmarks Must Go Beyond Functional Correctness\") By Surya Gunukula, Jerry Yicheng Wang, Kevin Zhang 10.21.2026 [![Image 90: Precision Timing Special Report](https://www.eetimes.com/wp-content/uploads/featured.png?fit=921%2C557?w=62)](https://www.eetimes.com/precision-timing-special-report/ \"Precision Timing Special Report\") [Precision Timing Special Report](https://www.eetimes.com/precision-timing-special-report/ \"Precision Timing Special Report\") By SiTime, Micro Crystal, Abracon, ECS Inc. International, Kyocera AVX 10.19.2026 [![Image 91: Replac…",
-      "summary_language": "ja",
-      "url": "https://www.eetimes.com/wp-content/uploads/featured.png?fit=921%2C557?w=62",
-      "first_seen": "2026-10-22T06:41:49+09:00",
-      "status": "New"
-    },
-    {
-      "id": "c61f95e73ebc6fcaf775e229",
-      "published_at": "2026-10-21T00:00:00Z",
-      "collected_at_jst": "2026-10-22T06:41:49+09:00",
-      "region": "Asia",
-      "country": "United States",
-      "topics": [
-        "Semiconductors & Telecom"
-      ],
-      "article_frames": [
-        "Technology Innovation"
-      ],
-      "innovation_policy": false,
-      "policy_areas": [],
-      "policy_relevance": 0,
-      "source_type": "Major Media",
-      "source": "EE Times",
-      "organization": "EE Times",
-      "academic_kind": "News & Official Release",
-      "review_status": "",
-      "venue": "",
-      "doi": "",
-      "citation_count": 0,
-      "discovery_method": "Official publisher listing via Jina reader; original URL retained",
-      "collection_mode": "Daily",
-      "title": "インドのOSAT拡大で半導体テスト技術に注目",
-      "title_original": "India’s OSAT Buildout Puts Semiconductor Testing in Focus",
-      "summary": "インドでOSAT事業の拡大が進む中、Kaynes Semiconが半導体テストシステムを選定した。ほかのOSATも設備評価を続けており、半導体生産に向けたテスト工程の整備が進んでいる。",
-      "summary_original": "ps://www.eetimes.com/wp-content/uploads/fetaure-image-test-option-2-e1792589633725.png?fit=1200%2C670?w=405)](https://www.eetimes.com/indias-osat-buildout-puts-semiconductor-testing-in-focus/ \"India’s OSAT Buildout Puts Semiconductor Testing in Focus\") News [India’s OSAT Buildout Puts Semiconductor Testing in Focus](https://www.eetimes.com/indias-osat-buildout-puts-semiconductor-testing-in-focus/) NI said Kaynes Semicon has selected its semiconductor test systems, while other Indian OSATs continue to evaluate equipment as manufacturers prepare for production. By[Yashasvini Razdan](https://www.eetimes.com/author/yashasvini-razdan/ \"Posts by Yashasvini Razdan\") 10.21.2026 0 [![Image 98: Edge…",
-      "summary_language": "ja",
-      "url": "https://www.eetimes.com/indias-osat-buildout-puts-semiconductor-testing-in-focus/",
-      "first_seen": "2026-10-22T06:41:49+09:00",
-      "status": "New"
-    },
-    {
-      "id": "a6717acdedbbc4ee57f3058c",
-      "published_at": "2026-10-21T00:00:00Z",
-      "collected_at_jst": "2026-10-22T06:41:49+09:00",
-      "region": "Asia",
-      "country": "United States",
-      "topics": [
-        "Artificial Intelligence",
-        "Semiconductors & Telecom"
-      ],
-      "article_frames": [
-        "Technology Innovation"
-      ],
-      "innovation_policy": false,
-      "policy_areas": [],
-      "policy_relevance": 0,
-      "source_type": "Major Media",
-      "source": "EE Times",
-      "organization": "EE Times",
-      "academic_kind": "News & Official Release",
-      "review_status": "",
-      "venue": "",
-      "doi": "",
-      "citation_count": 0,
-      "discovery_method": "Official publisher listing via Jina reader; original URL retained",
-      "collection_mode": "Daily",
-      "title": "マルチモーダル演算と階層メモリを備えるエッジAI MCU",
-      "title_original": "![Image 98: Edge AI MCU Features Multimodal Compute, Tiered Memory",
-      "summary": "マルチモーダル演算と階層メモリを搭載するエッジAIマイコンが示された。半導体の具体的な設計・機能に関する開発動向を扱っている。",
-      "summary_original": "selected its semiconductor test systems, while other Indian OSATs continue to evaluate equipment as manufacturers prepare for production. By[Yashasvini Razdan](https://www.eetimes.com/author/yashasvini-razdan/ \"Posts by Yashasvini Razdan\") 10.21.2026 0 [![Image 98: Edge AI MCU Features Multimodal Compute, Tiered Memory](https://www.eetimes.com/wp-content/uploads/Hero-image-Synaptics-1.jpg?fit=1200%2C704?w=405)](https://www.eetimes.com/edge-ai-mcu-features-multimodal-compute-tiered-memory/ \"Edge AI MCU Features Multimodal Compute, Tiered Memory\") News [Edge AI MCU Features Multimodal Compute, Tiered Memory](https://www.eetimes.com/edge-ai-mcu-features-multimodal-compute-tiered-memory/) A new…",
-      "summary_language": "ja",
-      "url": "https://www.eetimes.com/wp-content/uploads/Hero-image-Synaptics-1.jpg?fit=1200%2C704?w=405",
-      "first_seen": "2026-10-22T06:41:49+09:00",
-      "status": "New"
-    },
-    {
-      "id": "90616d6a8a579042269bde6b",
-      "published_at": "2026-10-21T00:00:00Z",
-      "collected_at_jst": "2026-10-22T06:41:49+09:00",
-      "region": "Global",
-      "country": "Global",
-      "topics": [
-        "Artificial Intelligence"
-      ],
-      "article_frames": [
-        "Technology Innovation"
-      ],
-      "innovation_policy": false,
-      "policy_areas": [],
-      "policy_relevance": 0,
-      "source_type": "Journal Article",
-      "source": "Proceedings of the Royal Society A Mathematical Physical and Engineering Sciences",
-      "organization": "Proceedings of the Royal Society A Mathematical Physical and Engineering Sciences",
-      "academic_kind": "Journal Article",
-      "review_status": "Journal record — confirm peer review on publisher page",
-      "venue": "Proceedings of the Royal Society A Mathematical Physical and Engineering Sciences",
-      "doi": "https://doi.org/10.1098/rspa.2026.0073",
-      "citation_count": 0,
-      "discovery_method": "OpenAlex",
-      "collection_mode": "Daily",
-      "title": "力学情報を組み込んだ深層学習で極端事象を予測",
-      "title_original": "Dynamics-informed deep learning for predicting extreme events",
-      "summary": "有限時間リアプノフ指数を前兆として用い、OTDモードで計算を効率化したTransformerにより、カオス系の極端事象を予測する手法を提案した。Kolmogorov流で、従来の観測量ベース手法を上回る長期予測性能を示した。",
-      "summary_original": "OpenAlex research topics: Model Reduction and Neural Networks; Chaos control and synchronization; Meteorological Phenomena and Simulations; extreme event prediction; transient instability; finite-time Lyapunov exponents; precursors; model reduction; Kolmogorov flow; intermittent turbulence; long-lead forecasting; chaotic systems",
-      "summary_language": "ja",
-      "url": "https://doi.org/10.1098/rspa.2026.0073",
       "first_seen": "2026-10-22T06:41:49+09:00",
       "status": "New"
     }
