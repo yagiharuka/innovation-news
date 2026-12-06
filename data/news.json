@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "updated_at": "2026-12-05T20:59:08Z",
-  "updated_at_jst": "2026-12-06T05:59:08+09:00",
+  "updated_at": "2026-12-06T09:58:04Z",
+  "updated_at_jst": "2026-12-06T18:58:04+09:00",
   "source_policy": "Government, official company, established policy institute, major or specialist media, leading scientific publications, and clearly labeled scholarly records from OpenAlex, arXiv, and official scholarly endpoints.",
   "history_windows": {
     "innovation_policy_days": 365,
@@ -8319,6 +8319,109 @@
       "status": "New"
     },
     {
+      "id": "1f547a14208e55e862c1e8b9",
+      "published_at": "2026-12-02T00:00:00Z",
+      "collected_at_jst": "2026-12-06T18:58:04+09:00",
+      "region": "Global",
+      "country": "Global",
+      "topics": [
+        "Quantum",
+        "Healthcare"
+      ],
+      "article_frames": [
+        "Technology Innovation"
+      ],
+      "innovation_policy": false,
+      "policy_areas": [],
+      "policy_relevance": 0,
+      "source_type": "Preprint",
+      "source": "Zenodo (CERN European Organization for Nuclear Research)",
+      "organization": "European Organization for Nuclear Research",
+      "academic_kind": "Preprint",
+      "review_status": "Not peer reviewed",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "https://doi.org/10.5281/zenodo.24758559",
+      "citation_count": 1,
+      "discovery_method": "OpenAlex",
+      "collection_mode": "Weekly",
+      "title": "生体・デジタル連続性をめぐる複合アーキテクチャを提案",
+      "title_original": "Overcoming Biological Entropy and the Bandwidth Wall: A Dual-Path Bio-Digital Continuity Architecture Integrating Partial Epigenetic Reprogramming, High-Bandwidth Brain-Computer Interfaces, and Quantum Information Constraints",
+      "summary": "プレプリントは、部分的エピジェネティック再プログラム化と高帯域BCIを組み合わせる二経路型アーキテクチャを提案した。量子もつれや状態テレポーテーションの計算実験で情報制約を検討している。",
+      "summary_original": "OpenAlex research topics: Neuroethics, Human Enhancement, Biomedical Innovations; Cybernetics and Technology in Society; Neuroscience and Neural Engineering; mind uploading; brain-computer interface; epigenetic reprogramming; cellular senescence; continuity of consciousness; quantum teleportation; Bell-CHSH inequality; decoherence; quantum entanglement",
+      "summary_language": "ja",
+      "url": "https://doi.org/10.5281/zenodo.24758559",
+      "first_seen": "2026-12-06T18:58:04+09:00",
+      "status": "New"
+    },
+    {
+      "id": "c0cf35e7042a2e165b220850",
+      "published_at": "2026-12-02T00:00:00Z",
+      "collected_at_jst": "2026-12-06T18:58:04+09:00",
+      "region": "Global",
+      "country": "Global",
+      "topics": [
+        "Space"
+      ],
+      "article_frames": [
+        "Technology Innovation"
+      ],
+      "innovation_policy": false,
+      "policy_areas": [],
+      "policy_relevance": 0,
+      "source_type": "Preprint",
+      "source": "arXiv",
+      "organization": "arXiv",
+      "academic_kind": "Preprint",
+      "review_status": "Not peer reviewed",
+      "venue": "arXiv",
+      "doi": "https://doi.org/10.48550/arxiv.2612.03167",
+      "citation_count": 1,
+      "discovery_method": "OpenAlex",
+      "collection_mode": "Weekly",
+      "title": "Gaia第4次データリリース、20億超天体の位置天文情報を収録",
+      "title_original": "Gaia Data Release 4: The astrometric solution",
+      "summary": "ESAのGaia DR4は、観測モデルと処理手法を改良し、20億超天体の位置・年周視差・固有運動などを収録した。個別CCD観測の時系列位置天文データも提供する。",
+      "summary_original": "OpenAlex research topics: Stellar, planetary, and galactic studies; Astronomy and Astrophysical Research; Astronomical Observations and Instrumentation; Gaia DR4; astrometric solution; astrometry; parallax; proper motions; orbital solution",
+      "summary_language": "ja",
+      "url": "https://doi.org/10.48550/arxiv.2612.03167",
+      "first_seen": "2026-12-06T18:58:04+09:00",
+      "status": "New"
+    },
+    {
+      "id": "428fcd175bd66426ed7efa69",
+      "published_at": "2026-12-02T00:00:00Z",
+      "collected_at_jst": "2026-12-06T18:58:04+09:00",
+      "region": "Global",
+      "country": "Global",
+      "topics": [
+        "Fusion Energy"
+      ],
+      "article_frames": [
+        "Technology Innovation"
+      ],
+      "innovation_policy": false,
+      "policy_areas": [],
+      "policy_relevance": 0,
+      "source_type": "Preprint",
+      "source": "arXiv",
+      "organization": "arXiv",
+      "academic_kind": "Preprint",
+      "review_status": "Not peer reviewed",
+      "venue": "arXiv",
+      "doi": "https://doi.org/10.48550/arxiv.2612.04075",
+      "citation_count": 0,
+      "discovery_method": "OpenAlex",
+      "collection_mode": "Weekly",
+      "title": "核融合プラズマのアルヴェンモードを抽出する新手法",
+      "title_original": "Frequency-selective initial-value calculation of Alfvén eigenmodes and quasimodes with arbitrary fast-ion distributions",
+      "summary": "研究チームは、任意の高速イオン分布に対応する初期値計算法KIMEXを開発した。減衰を含む固有モードと準モードを統一的に扱い、トカマク条件で複数モードを識別した。",
+      "summary_original": "OpenAlex research topics: Magnetic confinement fusion research; Fusion and Plasma Physics Studies; Dust and Plasma Wave Phenomena; Alfvén eigenmodes; quasimodes; fast ion distribution; toroidal Alfvén eigenmodes; Landau damping; ion acoustic waves; neutral beam injection; beta-induced Alfvén eigenmodes; mode damping",
+      "summary_language": "ja",
+      "url": "https://doi.org/10.48550/arxiv.2612.04075",
+      "first_seen": "2026-12-06T18:58:04+09:00",
+      "status": "New"
+    },
+    {
       "id": "280d17e1ae36ae482cd9b060",
       "published_at": "2026-12-02T00:00:00Z",
       "collected_at_jst": "2026-12-04T04:30:33+09:00",
@@ -12226,6 +12329,40 @@
       "status": "New"
     },
     {
+      "id": "5027339d389f88618e79383b",
+      "published_at": "2026-12-01T00:00:00Z",
+      "collected_at_jst": "2026-12-06T18:58:04+09:00",
+      "region": "Global",
+      "country": "Global",
+      "topics": [
+        "Semiconductors & Telecom"
+      ],
+      "article_frames": [
+        "Technology Innovation"
+      ],
+      "innovation_policy": false,
+      "policy_areas": [],
+      "policy_relevance": 0,
+      "source_type": "Preprint",
+      "source": "arXiv",
+      "organization": "arXiv",
+      "academic_kind": "Preprint",
+      "review_status": "Not peer reviewed",
+      "venue": "arXiv",
+      "doi": "https://doi.org/10.48550/arxiv.2612.02094",
+      "citation_count": 0,
+      "discovery_method": "OpenAlex",
+      "collection_mode": "Weekly",
+      "title": "光ファイバー端面にナノフォトニック素子を集積",
+      "title_original": "Transfer-printed suspended nanophotonic devices on optical fibre-tips",
+      "summary": "研究チームは、膜構造を用いて懸架型シリコンフォトニック結晶共振器を光ファイバー端面へ転写印刷した。高いQ値を維持し、温度計測と複数点の熱マッピングを実証した。",
+      "summary_original": "OpenAlex research topics: Photonic and Optical Devices; Photonic Crystals and Applications; Advanced Fiber Optic Sensors; transfer printing; quality factor; air cladding; multicore fiber; temperature mapping; microheaters",
+      "summary_language": "ja",
+      "url": "https://doi.org/10.48550/arxiv.2612.02094",
+      "first_seen": "2026-12-06T18:58:04+09:00",
+      "status": "New"
+    },
+    {
       "id": "01929542b7254b97b8d88b5a",
       "published_at": "2026-12-01T00:00:00Z",
       "collected_at_jst": "2026-12-05T06:58:32+09:00",
@@ -14355,6 +14492,40 @@
       "status": "New"
     },
     {
+      "id": "c34198379b7dd52f2a89aba6",
+      "published_at": "2026-11-30T15:20:32Z",
+      "collected_at_jst": "2026-12-06T18:58:04+09:00",
+      "region": "Global",
+      "country": "Global",
+      "topics": [
+        "Fusion Energy"
+      ],
+      "article_frames": [
+        "Technology Innovation"
+      ],
+      "innovation_policy": false,
+      "policy_areas": [],
+      "policy_relevance": 0,
+      "source_type": "Industry Association",
+      "source": "Fusion Industry Association",
+      "organization": "Fusion Industry Association",
+      "academic_kind": "News & Official Release",
+      "review_status": "",
+      "venue": "",
+      "doi": "",
+      "citation_count": 0,
+      "discovery_method": "feed",
+      "collection_mode": "Weekly",
+      "title": "核融合プラズマの閉じ込めを説明する40年来の課題を解明",
+      "title_original": "Scientists solve 40-year fusion machine puzzle on trapping superheated plasma",
+      "summary": "Swiss Plasma Centerの研究者は、核融合プラズマが高閉じ込めモードへ移行する仕組みを説明する理論モデルを開発した。閉じ込め改善に必要な加熱電力の予測に役立つ。",
+      "summary_original": "Researchers at the Swiss Plasma Center developed a theoretical model addressing how fusion plasmas transition into high-confinement mode. The research provides a framework for predicting the heating power needed to improve plasma confinement, with implications for future fusion machines. The post Scientists solve 40-year fusion machine puzzle on trapping superheated plasma appeared first on Fusion Industry Association .",
+      "summary_language": "ja",
+      "url": "https://interestingengineering.com/energy/40-year-nuclear-fusion-reactor-puzzle-solved?mc_cid=382b56b14e&mc_eid=01cd8fe465#new_tab&utm_source=rss&utm_medium=rss&utm_campaign=scientists-solve-40-year-fusion-machine-puzzle-on-trapping-superheated-plasma",
+      "first_seen": "2026-12-06T18:58:04+09:00",
+      "status": "New"
+    },
+    {
       "id": "6d948994692b7b42fa88288c",
       "published_at": "2026-11-30T15:15:41Z",
       "collected_at_jst": "2026-12-01T15:46:57+09:00",
@@ -14420,6 +14591,40 @@
       "summary_language": "ja",
       "url": "https://www.fiercebiotech.com/pharma/summit-ivonescimab-beats-keytruda-combo-global-lung-cancer-trial-30-progression-or-death",
       "first_seen": "2026-12-01T15:46:57+09:00",
+      "status": "New"
+    },
+    {
+      "id": "e4092e173ab307e445a78252",
+      "published_at": "2026-11-30T15:14:06Z",
+      "collected_at_jst": "2026-12-06T18:58:04+09:00",
+      "region": "Asia",
+      "country": "Global",
+      "topics": [
+        "Fusion Energy"
+      ],
+      "article_frames": [
+        "Technology Innovation"
+      ],
+      "innovation_policy": false,
+      "policy_areas": [],
+      "policy_relevance": 0,
+      "source_type": "Industry Association",
+      "source": "Fusion Industry Association",
+      "organization": "Fusion Industry Association",
+      "academic_kind": "News & Official Release",
+      "review_status": "",
+      "venue": "",
+      "doi": "",
+      "citation_count": 0,
+      "discovery_method": "feed",
+      "collection_mode": "Weekly",
+      "title": "Starlight Engine、核融合発電実証に向け57社連合を発足",
+      "title_original": "Starlight Engine Launches the FAST Alliance (FASTA) to Advance Fusion Power Demonstration, Commercialization, and Industrialization",
+      "summary": "Starlight Engineは、エネルギーや製造など57社でFAST Allianceを発足した。連合はサプライチェーン構築とFAST実証プラントの建設を支援し、2030年代の核融合発電を目指す。",
+      "summary_original": "Japan-based Starlight Engine launched the FAST Alliance (FASTA), bringing together 57 companies across energy, engineering, construction, manufacturing, finance, and other sectors. The alliance will support cross-industry collaboration, supply chain development, and the construction of the FAST demonstration plant, targeting fusion power generation in the 2030s. The post Starlight Engine Launches the FAST Alliance (FASTA) to Advance Fusion Power Demonstration, Commercialization, and Industrialization appeared first on Fusion Industry Association .",
+      "summary_language": "ja",
+      "url": "https://asia.nikkei.com/business/energy/japan-s-top-companies-form-nuclear-fusion-alliance-for-faster-development?mc_cid=382b56b14e&mc_eid=01cd8fe465#new_tab&utm_source=rss&utm_medium=rss&utm_campaign=starlight-engine-launches-the-fast-alliance-fasta-to-advance-fusion-power-demonstration-commercialization-and-industrialization",
+      "first_seen": "2026-12-06T18:58:04+09:00",
       "status": "New"
     },
     {
@@ -85952,216 +86157,6 @@
       "summary_original": "The seasoning liquid used in pickle production has traditionally been discarded because its high salt content makes it difficult to reuse. A research group led by Professor Satoshi Nakai of the Graduate School of Advanced Science and Engineering at Hiroshima University demonstrated that DHA and EPA can be produced using waste seasoning liquid generated duri… Demand is increasing for functional foods containing DHA and EPA, including DHA and EPA supplements and DHA- and EPA-enriched eggs. DHA and EPA are also essential for the growth of marine fish and are used in feed for aquaculture. The research group focused on thraustochytrids, microorganisms that produce DHA and EPA. These microorganis…",
       "summary_language": "ja",
       "url": "https://sj.jst.go.jp/news/202610/n1028-01k.html",
-      "first_seen": "2026-10-29T04:04:29+09:00",
-      "status": "New"
-    },
-    {
-      "id": "fc74774bd32254f4c07b2fff",
-      "published_at": "2026-10-28T00:00:00Z",
-      "collected_at_jst": "2026-10-29T04:04:29+09:00",
-      "region": "United States",
-      "country": "Japan",
-      "topics": [
-        "Space"
-      ],
-      "article_frames": [
-        "Innovation Policy"
-      ],
-      "innovation_policy": true,
-      "policy_areas": [
-        "Public Procurement & Industrial Policy",
-        "National Programs & Strategy"
-      ],
-      "policy_relevance": 4,
-      "source_type": "Official Company",
-      "source": "Astroscale News",
-      "organization": "Astroscale News",
-      "academic_kind": "News & Official Release",
-      "review_status": "",
-      "venue": "",
-      "doi": "",
-      "citation_count": 0,
-      "discovery_method": "Official-site listing and page metadata",
-      "collection_mode": "Daily",
-      "title": "Astroscale、英国国防省の宇宙防衛プログラムで1,500万ポンド契約",
-      "title_original": "Astroscale Awarded £15 million MOD Contract as UK Government Strengthens Focus on Resilience in Space",
-      "summary": "Astroscale英国子会社が、宇宙インフラの防護・強靱化を目的とする英国国防省の新防衛プログラム「LEDA」の主契約者に選定された。",
-      "summary_original": "Harwell, Oxfordshire, 28 October 2026 – Astroscale’s UK subsidiary (Astroscale Ltd) has been awarded a £15 million contract by the UK Ministry of Defence (MoD) as Prime Contractor for LEDA, a new defence programme that builds on the company’s experience developing capabilities to understand, protect and operate in space. The recently published UK Space Strategy identifies defence and national security as a central priority, with a focus on protecting critical space infrastructure and building a more resilient space sector. With the knowledge that satellites underpin the communications, navigation and intelligence services on which the UK relies, the strategy emphasises the… As the space env…",
-      "summary_language": "ja",
-      "url": "https://www.astroscale.com/en/news/astroscale-awarded-gbp15-million-mod-contract-as-uk-government-strengthens-focus-on-resilience-in-space",
-      "first_seen": "2026-10-29T04:04:29+09:00",
-      "status": "New"
-    },
-    {
-      "id": "641c8fc08486522f62343788",
-      "published_at": "2026-10-28T00:00:00Z",
-      "collected_at_jst": "2026-10-29T04:04:29+09:00",
-      "region": "Asia",
-      "country": "Japan",
-      "topics": [
-        "Biotechnology"
-      ],
-      "article_frames": [
-        "Innovation Policy"
-      ],
-      "innovation_policy": true,
-      "policy_areas": [
-        "Regulation & Governance"
-      ],
-      "policy_relevance": 4,
-      "source_type": "Major Media",
-      "source": "日経バイオテク",
-      "organization": "日経バイオテク",
-      "academic_kind": "News & Official Release",
-      "review_status": "",
-      "venue": "",
-      "doi": "",
-      "citation_count": 0,
-      "discovery_method": "Official-site listing and page metadata",
-      "collection_mode": "Daily",
-      "title": "米国、対外投資規制案でバイオテクノロジーを禁止対象に追加",
-      "title_original": "米国が中国などへの対外投資規制案を発表、バイオテクノロジーを禁止対象に追加",
-      "summary": "米財務省は、COINS法の施行に向けた対外投資安全保障プログラムの規則制定案を発表した。中国など懸念国への投資を禁止する技術分野にバイオテクノロジーを追加し、2026年12月7日まで意見を募集する。",
-      "summary_original": "米財務省は2026年10月22日、対外投資安全保障プログラム（Outbound Investment Security Program：OISP）の更新に向け、規則制定案告知（Notice of Proposed Rulemaking：NPRM）を発表した。2026会計年度国防権限法（NDAA 2026）の一部として2025年12月18日に可決された包括的対外投資国家安全保障法（Comprehensive Outbound Investment National Security Act：COINS法）のSubtitle Cを施行するためのNPRMで、中国など「懸念国」への投資を禁止する技術として、バイオテクノロジーが追加で指定された。COINS法は、懸念国における特定技術分野への米国人や米国企業による投資を規制するものだ。財務省は2026年12月7日まで、今回のNPRMに対するパブリックコメントを受け付けている。",
-      "summary_language": "ja",
-      "url": "https://bio.nikkeibp.co.jp/atcl/news/p1/26/10/27/15151/",
-      "first_seen": "2026-10-29T04:04:29+09:00",
-      "status": "New"
-    },
-    {
-      "id": "0994c01082bbf8b98fdfab16",
-      "published_at": "2026-10-28T00:00:00Z",
-      "collected_at_jst": "2026-10-29T04:04:29+09:00",
-      "region": "Asia",
-      "country": "Japan",
-      "topics": [
-        "Biotechnology",
-        "Healthcare"
-      ],
-      "article_frames": [
-        "Technology Innovation"
-      ],
-      "innovation_policy": false,
-      "policy_areas": [],
-      "policy_relevance": 0,
-      "source_type": "Major Media",
-      "source": "日経バイオテク",
-      "organization": "日経バイオテク",
-      "academic_kind": "News & Official Release",
-      "review_status": "",
-      "venue": "",
-      "doi": "",
-      "citation_count": 0,
-      "discovery_method": "Official-site listing and page metadata",
-      "collection_mode": "Daily",
-      "title": "Heartseed、iPS細胞由来心筋球治療の第1/2相治験で第1例目に投与",
-      "title_original": "Heartseed、iPS細胞由来心筋球のカテーテル投与プログラム・HS-005の第1/2相で虚血性心疾患の第1例目に投与",
-      "summary": "Heartseedは、他家iPS細胞由来心筋球をカテーテルで心筋内に投与するHS-005について、重症心不全患者を対象とした国内第1/2相EMERALD試験で第1例目への投与を完了した。独立安全性評価委員会は投与後4週間のデータを基に治験継続を承認した。",
-      "summary_original": "Heartseedは2026年10月27日、他家iPS細胞由来心筋球を心筋内にカテーテル投与する治療プログラム・HS-005について、国内第1/2相企業主導治験（EMERALD試験、jRCT2033250454）で虚血性心疾患を原疾患とする重症心不全患者の第1例目へ投与が完了したことを発表した。独立安全性評価委員会は投与後4週間のデータを基に治験継続を承認している。同社は今後、2例目以降の組み入れも実施する。 ●研究・開発、事業化、そして規制動向までバイオテクノロジーに関する最新情報を網羅する日本最大級の専門メディアです●年間記事配信数は4000本以上",
-      "summary_language": "ja",
-      "url": "https://bio.nikkeibp.co.jp/atcl/news/p1/26/10/27/15156/",
-      "first_seen": "2026-10-29T04:04:29+09:00",
-      "status": "New"
-    },
-    {
-      "id": "6b2ecae27a5a996f47fe70b0",
-      "published_at": "2026-10-28T00:00:00Z",
-      "collected_at_jst": "2026-10-29T04:04:29+09:00",
-      "region": "Global",
-      "country": "Global",
-      "topics": [
-        "Biotechnology"
-      ],
-      "article_frames": [
-        "Technology Innovation"
-      ],
-      "innovation_policy": false,
-      "policy_areas": [],
-      "policy_relevance": 0,
-      "source_type": "Scientific Publication",
-      "source": "Nature",
-      "organization": "Nature",
-      "academic_kind": "News & Official Release",
-      "review_status": "",
-      "venue": "",
-      "doi": "",
-      "citation_count": 0,
-      "discovery_method": "feed",
-      "collection_mode": "Daily",
-      "title": "タンデムリピート変異が免疫細胞特異的な遺伝子発現を形成",
-      "title_original": "Tandem repeat variation shapes immune cell type-specific gene expression",
-      "summary": "全ゲノム解析と細胞レベルの遺伝子発現測定により、ヒトゲノムのタンデムリピート長の変異が、免疫細胞の種類ごとの遺伝子制御・発現や複雑形質の構造に関与することが示された。",
-      "summary_original": "Nature, Published online: 28 October 2026; doi:10.1038/s41586-026-10438-2 Whole-genome sequencing and cell-level gene expression measurements show that length variation in tandem repeats in the human genome contributes to cell type-specific differences in gene regulation and expression, as well as the architecture of complex traits.",
-      "summary_language": "ja",
-      "url": "https://www.nature.com/articles/s41586-026-10438-2",
-      "first_seen": "2026-10-29T04:04:29+09:00",
-      "status": "New"
-    },
-    {
-      "id": "fe624a77e647d93abeaca29c",
-      "published_at": "2026-10-28T00:00:00Z",
-      "collected_at_jst": "2026-10-29T04:04:29+09:00",
-      "region": "Global",
-      "country": "Global",
-      "topics": [
-        "Semiconductors & Telecom"
-      ],
-      "article_frames": [
-        "Technology Innovation"
-      ],
-      "innovation_policy": false,
-      "policy_areas": [],
-      "policy_relevance": 0,
-      "source_type": "Scientific Publication",
-      "source": "Nature",
-      "organization": "Nature",
-      "academic_kind": "News & Official Release",
-      "review_status": "",
-      "venue": "",
-      "doi": "",
-      "citation_count": 0,
-      "discovery_method": "feed",
-      "collection_mode": "Daily",
-      "title": "ビスマス硫化物の擬直接半導体で電子・正孔再結合を抑制",
-      "title_original": "Delayed electron–hole recombination in a pseudo-direct semiconductor",
-      "summary": "ビスマス硫化物の擬直接バンドギャップ特性により、強い光吸収を保ちながら二分子電子・正孔再結合を遅らせられることが示された。",
-      "summary_original": "Nature, Published online: 28 October 2026; doi:10.1038/s41586-026-11223-x Pseudo-direct bandgap character in bismuth sulfide retards bimolecular electron–hole recombination while preserving strong light absorption.",
-      "summary_language": "ja",
-      "url": "https://www.nature.com/articles/s41586-026-11223-x",
-      "first_seen": "2026-10-29T04:04:29+09:00",
-      "status": "New"
-    },
-    {
-      "id": "7ad4c11d580ea985f333a2ef",
-      "published_at": "2026-10-28T00:00:00Z",
-      "collected_at_jst": "2026-10-29T04:04:29+09:00",
-      "region": "Global",
-      "country": "Global",
-      "topics": [
-        "Biotechnology"
-      ],
-      "article_frames": [
-        "Technology Innovation"
-      ],
-      "innovation_policy": false,
-      "policy_areas": [],
-      "policy_relevance": 0,
-      "source_type": "Scientific Publication",
-      "source": "Nature",
-      "organization": "Nature",
-      "academic_kind": "News & Official Release",
-      "review_status": "",
-      "venue": "",
-      "doi": "",
-      "citation_count": 0,
-      "discovery_method": "feed",
-      "collection_mode": "Daily",
-      "title": "ヒト大脳皮質ニューロンのゲノム異常、出生前後に大部分が除去",
-      "title_original": "Perinatal elimination of genetically aberrant human cortical neurons",
-      "summary": "単一ニューロンシーケンシングにより、出生前のヒト大脳皮質ニューロンではゲノム異常が広く見られるものの、出生前後にその大部分が除去されることが示された。発達過程のゲノム品質管理を示唆する。",
-      "summary_original": "Nature, Published online: 28 October 2026; doi:10.1038/s41586-026-11190-3 Single-neuron sequencing shows that widespread genomic abnormalities are common prenatally but largely eliminated around birth, indicating developmental genome quality control in human neurons.",
-      "summary_language": "ja",
-      "url": "https://www.nature.com/articles/s41586-026-11190-3",
       "first_seen": "2026-10-29T04:04:29+09:00",
       "status": "New"
     }
