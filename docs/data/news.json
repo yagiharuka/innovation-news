@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "updated_at": "2026-12-08T22:27:52Z",
-  "updated_at_jst": "2026-12-09T07:27:52+09:00",
+  "updated_at": "2026-12-09T14:50:15Z",
+  "updated_at_jst": "2026-12-09T23:50:15+09:00",
   "source_policy": "Government, official company, established policy institute, major or specialist media, leading scientific publications, and clearly labeled scholarly records from OpenAlex, arXiv, and official scholarly endpoints.",
   "history_windows": {
     "innovation_policy_days": 365,
@@ -15831,6 +15831,40 @@
       "summary_language": "ja",
       "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/02/news054.html",
       "first_seen": "2026-12-02T13:18:51+09:00",
+      "status": "New"
+    },
+    {
+      "id": "d67750865ded74012a35a4df",
+      "published_at": "2026-12-02T00:00:00Z",
+      "collected_at_jst": "2026-12-09T07:19:29+09:00",
+      "region": "EU & Europe",
+      "country": "European Union",
+      "topics": [],
+      "article_frames": [
+        "Innovation Policy"
+      ],
+      "innovation_policy": true,
+      "policy_areas": [
+        "Research System & Talent"
+      ],
+      "policy_relevance": 4,
+      "source_type": "Government",
+      "source": "European Innovation Council News",
+      "organization": "European Innovation Council News",
+      "academic_kind": "News & Official Release",
+      "review_status": "",
+      "venue": "",
+      "doi": "",
+      "citation_count": 0,
+      "discovery_method": "Official-site listing and page metadata",
+      "collection_mode": "Historical Backfill",
+      "title": "EIC理事会、研究・イノベーション・スタートアップ分野の女性向けEU行動計画を支持",
+      "title_original": "EIC Board statement on the EU Action Plan for Women in Research, Innovation and Startups",
+      "summary": "欧州イノベーション会議（EIC）理事会は、2026年12月2日に公表された研究・イノベーション・スタートアップ分野の女性向けEU行動計画を支持した。",
+      "summary_original": "The European Innovation Council (EIC) Board strongly welcomes and supports the EU Action Plan for Women in Research, Innovation and Startups published on 2 December 2026.",
+      "summary_language": "ja",
+      "url": "https://eic.ec.europa.eu/news/eic-board-statement-eu-action-plan-women-research-innovation-and-startups-2026-12-08_en",
+      "first_seen": "2026-12-02T09:00:00+09:00",
       "status": "New"
     },
     {
@@ -86149,43 +86183,6 @@
       "summary_original": "PRESS RELEASE — Infleqtion (NYSE: INFQ), a global leader in quantum computing and quantum sensing powered by neutral atom technology, demonstrated quantum timing capabilities to support navigation using the company’s Tiqker optical atomic clock. The demonstration took place during the Maritime Big Play Pacific (MBP-P) military exercise, an event sponsored b… This demonstration also supported BARB-26, a U.S. Navy exercise focused on emerging subsea and seabed warfare capabilities, in alignment with MBP-P. The demonstration provided an opportunity to evaluate precision timing technology in a maritime operational environment and inform future naval integration. “The Navy needs dependable timin…",
       "summary_language": "ja",
       "url": "https://thequantuminsider.com/2026/10/30/infleqtion-optical-atomic-clock-navy-exercise/",
-      "first_seen": "2026-10-31T05:05:59+09:00",
-      "status": "New"
-    },
-    {
-      "id": "a2743a427019b263295cda53",
-      "published_at": "2026-10-30T13:18:34Z",
-      "collected_at_jst": "2026-10-31T05:05:59+09:00",
-      "region": "Asia",
-      "country": "India",
-      "topics": [
-        "Artificial Intelligence",
-        "Semiconductors & Telecom"
-      ],
-      "article_frames": [
-        "Innovation Policy"
-      ],
-      "innovation_policy": true,
-      "policy_areas": [
-        "Regulation & Governance"
-      ],
-      "policy_relevance": 4,
-      "source_type": "Major Media",
-      "source": "The Hindu Sci-Tech",
-      "organization": "The Hindu Sci-Tech",
-      "academic_kind": "News & Official Release",
-      "review_status": "",
-      "venue": "",
-      "doi": "",
-      "citation_count": 0,
-      "discovery_method": "feed",
-      "collection_mode": "Daily",
-      "title": "インドTRAI、通信事業者にAI方針の取締役会承認と重大事故報告を提案",
-      "title_original": "TRAI proposes board-approved AI policies, mandatory reporting of serious incidents by telcos",
-      "summary": "インド電気通信規制庁（TRAI）は、通信ネットワークと通信サービスでの責任あるAI利用に関するガイドライン案を公表し、意見募集を開始した。",
-      "summary_original": "TRAI said it has floated the draft ‘Guidelines on Responsible Use of AI in Telecommunication Networks and Provision of Telecommunication Services’ for stakeholders' comments.",
-      "summary_language": "ja",
-      "url": "https://www.thehindu.com/sci-tech/trai-proposes-board-approved-ai-policies-mandatory-reporting-of-serious-incidents-by-telcos/article71645192.ece",
       "first_seen": "2026-10-31T05:05:59+09:00",
       "status": "New"
     }
