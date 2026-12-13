@@ -1,19 +1,19 @@
 {
   "schema_version": 3,
-  "updated_at": "2026-12-13T03:15:20Z",
+  "updated_at": "2026-12-13T15:38:05Z",
   "summary": {
     "checked": 305,
-    "succeeded": 268,
-    "failed": 37,
-    "entries_seen": 103465,
-    "entries_kept": 707
+    "succeeded": 269,
+    "failed": 36,
+    "entries_seen": 103443,
+    "entries_kept": 703
   },
   "current_run": {
-    "checked": 298,
-    "succeeded": 262,
-    "failed": 36,
-    "entries_seen": 103073,
-    "entries_kept": 677
+    "checked": 7,
+    "succeeded": 7,
+    "failed": 0,
+    "entries_seen": 370,
+    "entries_kept": 26
   },
   "coverage_summary": {
     "registered": 305,
@@ -137,8 +137,8 @@
       "detail": "",
       "entries_seen": 36,
       "entries_kept": 8,
-      "elapsed_seconds": 0.31,
-      "last_checked_at": "2026-12-06T09:58:04Z"
+      "elapsed_seconds": 0.96,
+      "last_checked_at": "2026-12-13T15:38:05Z"
     },
     {
       "name": "MIT Technology Review",
@@ -1503,9 +1503,9 @@
       "status": "ok",
       "detail": "",
       "entries_seen": 10,
-      "entries_kept": 6,
-      "elapsed_seconds": 0.85,
-      "last_checked_at": "2026-12-06T09:58:04Z"
+      "entries_kept": 4,
+      "elapsed_seconds": 0.54,
+      "last_checked_at": "2026-12-13T15:38:05Z"
     },
     {
       "name": "Japan Cabinet Office STI Strategy",
@@ -2279,8 +2279,8 @@
       "detail": "",
       "entries_seen": 40,
       "entries_kept": 8,
-      "elapsed_seconds": 1.02,
-      "last_checked_at": "2026-12-06T09:58:04Z"
+      "elapsed_seconds": 2.9,
+      "last_checked_at": "2026-12-13T15:38:05Z"
     },
     {
       "name": "AAAI Proceedings",
@@ -2295,12 +2295,12 @@
         "Artificial Intelligence",
         "Robotics"
       ],
-      "status": "error",
-      "detail": "https://r.jina.ai/http://ojs.aaai.org/index.php/AAAI/issue/current: HTTPError: 401 Client Error: Unauthorized for url: https://r.jina.ai/http://ojs.aaai.org/index.php/AAAI/issue/current",
-      "entries_seen": 0,
+      "status": "ok",
+      "detail": "official listing through Jina; original publisher URLs retained; detail_pages=0",
+      "entries_seen": 2,
       "entries_kept": 0,
-      "elapsed_seconds": 0.11,
-      "last_checked_at": "2026-12-06T09:58:04Z"
+      "elapsed_seconds": 0.84,
+      "last_checked_at": "2026-12-13T15:38:05Z"
     },
     {
       "name": "日本人工知能学会",
@@ -2319,8 +2319,8 @@
       "detail": "",
       "entries_seen": 10,
       "entries_kept": 0,
-      "elapsed_seconds": 4.29,
-      "last_checked_at": "2026-12-06T09:58:04Z"
+      "elapsed_seconds": 4.13,
+      "last_checked_at": "2026-12-13T15:38:05Z"
     },
     {
       "name": "3GPP",
@@ -2612,10 +2612,10 @@
       ],
       "status": "ok",
       "detail": "official frontend JSON API",
-      "entries_seen": 226,
-      "entries_kept": 0,
-      "elapsed_seconds": 0.4,
-      "last_checked_at": "2026-12-06T09:58:04Z"
+      "entries_seen": 227,
+      "entries_kept": 1,
+      "elapsed_seconds": 0.82,
+      "last_checked_at": "2026-12-13T15:38:05Z"
     },
     {
       "name": "TAE Technologies",
@@ -5517,11 +5517,11 @@
       "cadence": "weekly",
       "topic_tags": [],
       "status": "ok",
-      "detail": "",
-      "entries_seen": 70,
-      "entries_kept": 8,
-      "elapsed_seconds": 1.84,
-      "last_checked_at": "2026-12-06T09:58:04Z"
+      "detail": "Semiconductors & Telecom: HTTPError: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=semiconductor+telecommunications+photonics+advanced+packaging&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-13%2Cis_retracted%3Afalse%2Ctype%3Apreprint&sort=publication_date%3Adesc&per-page=10&select=id%2Cdoi%2Cdisplay_name%2Cpublication_date%2Ctype%2Ccited_by_count%2Cprimary_location%2Cauthorships%2Ctopics%2Ckeywords%2Clanguage%2Cabstract_inverted_index; Biotechnology: HTTPError: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=biotechnology+genomics+gene+editing+synthetic+biology&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-13%2Cis_retracted%3Afalse%2Ctype%3Apreprint&sort=publication_date%3Adesc&per-page=10&select=id%2Cdoi%2Cdisplay_name%2Cpublication_date%2Ctype%2Ccited_by_count%2Cprimary_location%2Cauthorships%2Ctopics%2Ckeywords%2Clanguage%2Cabstract_inverted_index; Space: HTTPError: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=space+technology+spacecraft+satellite+launch&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-13%2Cis_retracted%3Afalse%2Ctype%3Apreprint&sort=publication_date%3Adesc&per-page=10&select=id%2Cdoi%2Cdisplay_name%2Cpublication_date%2Ctype%2Ccited_by_count%2Cprimary_location%2Cauthorships%2Ctopics%2Ckeywords%2Clanguage%2Cabstract_inverted_index",
+      "entries_seen": 45,
+      "entries_kept": 5,
+      "elapsed_seconds": 4.06,
+      "last_checked_at": "2026-12-13T15:38:05Z"
     },
     {
       "name": "Reuters Technology & Science",

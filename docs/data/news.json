@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "updated_at": "2026-12-13T06:50:29Z",
-  "updated_at_jst": "2026-12-13T15:50:29+09:00",
+  "updated_at": "2026-12-13T15:38:05Z",
+  "updated_at_jst": "2026-12-14T00:38:05+09:00",
   "source_policy": "Government, official company, established policy institute, major or specialist media, leading scientific publications, and clearly labeled scholarly records from OpenAlex, arXiv, and official scholarly endpoints.",
   "history_windows": {
     "innovation_policy_days": 365,
@@ -3638,6 +3638,40 @@
       "status": "New"
     },
     {
+      "id": "fa183f4686cc991ec2734c86",
+      "published_at": "2026-12-10T18:59:12Z",
+      "collected_at_jst": "2026-12-14T00:38:05+09:00",
+      "region": "Global",
+      "country": "Global",
+      "topics": [
+        "Artificial Intelligence"
+      ],
+      "article_frames": [
+        "Technology Innovation"
+      ],
+      "innovation_policy": false,
+      "policy_areas": [],
+      "policy_relevance": 0,
+      "source_type": "Preprint",
+      "source": "arXiv",
+      "organization": "Cornell University",
+      "academic_kind": "Preprint",
+      "review_status": "Not peer reviewed",
+      "venue": "",
+      "doi": "",
+      "citation_count": 0,
+      "discovery_method": "feed",
+      "collection_mode": "Weekly",
+      "title": "GPUで高速化した多指ロボットの把持・安全運動生成手法",
+      "title_original": "DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering",
+      "summary": "プレプリントは、作業目的に基づく多指把持、接触を考慮した全身運動生成、オンライン安全フィルタリングを統合する「DexReach」を提案した。GPUによる距離計算や腕の逆運動学を用いる。",
+      "summary_original": "Task-driven multifingered manipulation requires contacts sustaining prescribed task wrenches within friction cones and effort bounds at the reached posture, alongside collision-free acquisition, waypoint transport, receptacle placement, release, and withdrawal. Because contact Jacobians and gravity torques vary across the chain, floating-hand load checks can fail after arm inverse kinematics (IK), leaving downstream constraints unverified until trajectories and feedback barriers are evaluated. We present DexReach, a GPU-accelerated, task-driven whole-body grasp, contact-aware motion, and online safety formulation. DexReach runs batched GPU signed-distance closure, arm IK, posture re-closure…",
+      "summary_language": "ja",
+      "url": "https://arxiv.org/abs/2612.17331v1",
+      "first_seen": "2026-12-14T00:38:05+09:00",
+      "status": "New"
+    },
+    {
       "id": "e8b10d63d39d46ec24622814",
       "published_at": "2026-12-10T18:49:39Z",
       "collected_at_jst": "2026-12-11T13:19:31+09:00",
@@ -6885,6 +6919,78 @@
       "summary_language": "ja",
       "url": "https://thequantuminsider.com/2026/12/09/psiquantum-globalfoundries-extend-silicon-photonics-partnership/",
       "first_seen": "2026-12-10T07:21:42+09:00",
+      "status": "New"
+    },
+    {
+      "id": "c614e73584c40adafcaac6da",
+      "published_at": "2026-12-09T15:12:57Z",
+      "collected_at_jst": "2026-12-14T00:38:05+09:00",
+      "region": "Global",
+      "country": "Global",
+      "topics": [
+        "Artificial Intelligence",
+        "Fusion Energy"
+      ],
+      "article_frames": [
+        "Technology Innovation"
+      ],
+      "innovation_policy": false,
+      "policy_areas": [],
+      "policy_relevance": 0,
+      "source_type": "Industry Association",
+      "source": "Fusion Industry Association",
+      "organization": "Fusion Industry Association",
+      "academic_kind": "News & Official Release",
+      "review_status": "",
+      "venue": "",
+      "doi": "",
+      "citation_count": 0,
+      "discovery_method": "feed",
+      "collection_mode": "Weekly",
+      "title": "機械学習で核融合実験データの解析を高速化",
+      "title_original": "Unlocking a decade of data from fusion energy experiments with machine learning",
+      "summary": "PPPLなどの研究者は、DIII-D国立核融合施設のデータを機械学習で解析するシステムを開発した。プラズマ診断の処理時間を数時間から数秒に短縮し、12年以上の実験データを解析する。",
+      "summary_original": "Researchers from Princeton Plasma Physics Laboratory (PPPL), General Atomics, and Princeton University have developed a machine learning system that reduces plasma diagnostic analysis time from hours to seconds. Using data from the DIII-D National Fusion Facility, the system enables direct measurements of deuterium fuel and will analyze more than 12 years of experimental data. The post Unlocking a decade of data from fusion energy experiments with machine learning appeared first on Fusion Industry Association .",
+      "summary_language": "ja",
+      "url": "https://phys.org/news/2026-12-decade-fusion-energy-machine.html?mc_cid=aea7a75534&mc_eid=01cd8fe465#new_tab&utm_source=rss&utm_medium=rss&utm_campaign=unlocking-a-decade-of-data-from-fusion-energy-experiments-with-machine-learning",
+      "first_seen": "2026-12-14T00:38:05+09:00",
+      "status": "New"
+    },
+    {
+      "id": "854f57e2edd28b6ca0813c2f",
+      "published_at": "2026-12-09T15:11:14Z",
+      "collected_at_jst": "2026-12-14T00:38:05+09:00",
+      "region": "Global",
+      "country": "Global",
+      "topics": [
+        "Robotics"
+      ],
+      "article_frames": [
+        "Innovation Policy"
+      ],
+      "innovation_policy": true,
+      "policy_areas": [
+        "R&D Funding & Tax Incentives",
+        "National Programs & Strategy"
+      ],
+      "policy_relevance": 4,
+      "source_type": "Industry Association",
+      "source": "Fusion Industry Association",
+      "organization": "Fusion Industry Association",
+      "academic_kind": "News & Official Release",
+      "review_status": "",
+      "venue": "",
+      "doi": "",
+      "citation_count": 0,
+      "discovery_method": "feed",
+      "collection_mode": "Weekly",
+      "title": "英国UKAEA、サウスヨークシャーに核融合試験施設2拠点を建設",
+      "title_original": "UKAEA to build two fusion test facilities in South Yorkshire",
+      "summary": "英国原子力公社（UKAEA）は、サウスヨークシャー当局から500万ポンドを確保し、核融合研究施設2拠点を整備する。材料・部品の耐熱試験と、遠隔保守用ロボットの開発を行い、STEP試作機を支援する。",
+      "summary_original": "The UK Atomic Energy Authority (UKAEA) has secured £5 million from the South Yorkshire Mayoral Combined Authority to establish two fusion research facilities in Rotherham. The HALO facility will test materials and components under extreme thermal conditions, while FORT will develop robotic systems for remote maintenance. Both facilities will support the development of the UK’s STEP prototype fusion machine, strengthen regional engineering capabilities, and create supply chain opportunities. The post UKAEA to build two fusion test facilities in South Yorkshire appeared first on Fusion Industry Association .",
+      "summary_language": "ja",
+      "url": "https://www.theengineer.co.uk/content/news/ukaea-secures-5m-for-two-new-fusion-research-facilities?mc_cid=aea7a75534&mc_eid=01cd8fe465#new_tab&utm_source=rss&utm_medium=rss&utm_campaign=ukaea-to-build-two-fusion-test-facilities-in-south-yorkshire",
+      "first_seen": "2026-12-14T00:38:05+09:00",
       "status": "New"
     },
     {
@@ -10794,6 +10900,40 @@
       "summary_language": "ja",
       "url": "https://www.thehindu.com/sci-tech/health/bharat-biotech-plans-phase-iii-trial-of-tuberculosis-vaccine-in-india/article71791787.ece",
       "first_seen": "2026-12-09T07:19:29+09:00",
+      "status": "New"
+    },
+    {
+      "id": "70d8acc61bfb2d859cfc292b",
+      "published_at": "2026-12-08T15:16:32Z",
+      "collected_at_jst": "2026-12-14T00:38:05+09:00",
+      "region": "Asia",
+      "country": "Global",
+      "topics": [
+        "Fusion Energy"
+      ],
+      "article_frames": [
+        "Technology Innovation"
+      ],
+      "innovation_policy": false,
+      "policy_areas": [],
+      "policy_relevance": 0,
+      "source_type": "Industry Association",
+      "source": "Fusion Industry Association",
+      "organization": "Fusion Industry Association",
+      "academic_kind": "News & Official Release",
+      "review_status": "",
+      "venue": "",
+      "doi": "",
+      "citation_count": 0,
+      "discovery_method": "feed",
+      "collection_mode": "Weekly",
+      "title": "中国の核融合装置、プラズマを11,339秒間維持",
+      "title_original": "Plasma sustained for record 11,339 seconds: China’s fusion machine claims endurance milestone",
+      "summary": "Energy Singularityは、高温超電導トカマク「HH70」で、1,000万℃のプラズマを11,339秒間運転した。核融合装置の運転持続時間に関する成果を示した。",
+      "summary_original": "China-based Energy Singularity has achieved plasma operation at 10 million degrees Celsius for 11,339 seconds using its HH70 high-temperature superconducting tokamak. The post Plasma sustained for record 11,339 seconds: China’s fusion machine claims endurance milestone appeared first on Fusion Industry Association .",
+      "summary_language": "ja",
+      "url": "https://interestingengineering.com/energy/chinese-fusion-reactor-claims-plasma-record?mc_cid=aea7a75534&mc_eid=01cd8fe465#new_tab&utm_source=rss&utm_medium=rss&utm_campaign=plasma-sustained-for-record-11339-seconds-chinas-fusion-machine-claims-endurance-milestone",
+      "first_seen": "2026-12-14T00:38:05+09:00",
       "status": "New"
     },
     {
@@ -86090,144 +86230,6 @@
       "summary_language": "ja",
       "url": "https://doi.org/10.1038/s41540-026-00849-2",
       "first_seen": "2026-11-07T07:20:47+09:00",
-      "status": "New"
-    },
-    {
-      "id": "5da21c5f986498b57f8705a7",
-      "published_at": "2026-11-05T00:00:00Z",
-      "collected_at_jst": "2026-11-07T07:20:47+09:00",
-      "region": "Global",
-      "country": "Global",
-      "topics": [
-        "Artificial Intelligence"
-      ],
-      "article_frames": [
-        "Technology Innovation"
-      ],
-      "innovation_policy": false,
-      "policy_areas": [],
-      "policy_relevance": 0,
-      "source_type": "Conference Paper",
-      "source": "ACM International Conference on Multimedia (ACM MM)",
-      "organization": "ACM International Conference on Multimedia (ACM MM)",
-      "academic_kind": "Conference Paper",
-      "review_status": "Conference proceedings — review status varies",
-      "venue": "ACM International Conference on Multimedia (ACM MM)",
-      "doi": "https://doi.org/10.1145/3767308.3836506",
-      "citation_count": 5,
-      "discovery_method": "OpenAlex",
-      "collection_mode": "Daily",
-      "title": "マルチモーダル検索向けの汎用埋め込み手法を開発",
-      "title_original": "Modality Curation: Building Universal Embeddings for Advanced Multimodal Information Retrieval",
-      "summary": "マルチモーダル情報検索のため、データキュレーションとモダリティ別学習設定を統合したUNITEを提案した。モダリティ間の競合を抑えるMAMCLにより、複数の検索ベンチマークで既存手法を上回った。",
-      "summary_original": "OpenAlex research topics: Multimodal Machine Learning Applications; Advanced Image and Video Retrieval Techniques; Image Retrieval and Classification Techniques; multimodal retrieval; cross-modal representation learning; cross-modal alignment; data curation; UNITE",
-      "summary_language": "ja",
-      "url": "https://doi.org/10.1145/3767308.3836506",
-      "first_seen": "2026-11-07T07:20:47+09:00",
-      "status": "New"
-    },
-    {
-      "id": "8faf5d0daf7025bd9a84106f",
-      "published_at": "2026-11-05T00:00:00Z",
-      "collected_at_jst": "2026-11-07T07:20:47+09:00",
-      "region": "Global",
-      "country": "Global",
-      "topics": [
-        "Artificial Intelligence",
-        "Robotics"
-      ],
-      "article_frames": [
-        "Technology Innovation"
-      ],
-      "innovation_policy": false,
-      "policy_areas": [],
-      "policy_relevance": 0,
-      "source_type": "Conference Paper",
-      "source": "ACM International Conference on Multimedia (ACM MM)",
-      "organization": "ACM International Conference on Multimedia (ACM MM)",
-      "academic_kind": "Conference Paper",
-      "review_status": "Conference proceedings — review status varies",
-      "venue": "ACM International Conference on Multimedia (ACM MM)",
-      "doi": "https://doi.org/10.1145/3767308.3836541",
-      "citation_count": 1,
-      "discovery_method": "OpenAlex",
-      "collection_mode": "Daily",
-      "title": "身体化AIの学習効率を高める「意図的練習」最適化手法",
-      "title_original": "Bridging VLMs and Embodied Intelligence with Deliberate Practice Policy Optimization",
-      "summary": "教師あり学習と強化学習を動的に切り替えるDPPOを提案し、疎なデータからの学習効率を向上させた。Pelican-VL 1.0はベースモデル比で20.3%性能が改善した。",
-      "summary_original": "OpenAlex research topics: Reinforcement Learning in Robotics; Multimodal Machine Learning Applications; Robot Manipulation and Learning; embodied AI; vision-language models; metacognitive training; supervised fine-tuning; reinforcement learning; preference learning; embodied agents; data bottleneck; resource allocation",
-      "summary_language": "ja",
-      "url": "https://doi.org/10.1145/3767308.3836541",
-      "first_seen": "2026-11-07T07:20:47+09:00",
-      "status": "New"
-    },
-    {
-      "id": "41f09b77b0788b852169bfc4",
-      "published_at": "2026-11-05T00:00:00Z",
-      "collected_at_jst": "2026-11-06T06:56:41+09:00",
-      "region": "EU & Europe",
-      "country": "European Union",
-      "topics": [],
-      "article_frames": [
-        "Innovation Policy"
-      ],
-      "innovation_policy": true,
-      "policy_areas": [
-        "R&D Funding & Tax Incentives",
-        "National Programs & Strategy"
-      ],
-      "policy_relevance": 5,
-      "source_type": "Government",
-      "source": "European Innovation Council News",
-      "organization": "European Innovation Council News",
-      "academic_kind": "News & Official Release",
-      "review_status": "",
-      "venue": "",
-      "doi": "",
-      "citation_count": 0,
-      "discovery_method": "Official-site listing and page metadata",
-      "collection_mode": "Daily",
-      "title": "欧州イノベーション会議、2027年に18億ユーロの支援を開始",
-      "title_original": "European Innovation Council launches €1.8 billion in funding for 2027",
-      "summary": "欧州イノベーション会議（EIC）は2027年、初期研究から商業化・事業拡大までを対象に18億ユーロを支援する。EUスタートアップ・スケールアップ戦略などに沿い、支援をより簡素で迅速、重点的なものにする。",
-      "summary_original": "In 2027, the EIC will continue to support high-potential innovators from early research to commercialisation and scale-up. The new programme also delivers on the EU Startup and Scaleup Strategy and the Competitiveness Compass by making EIC support simpler, faster and more targeted. It will also continue to strengthen support for scaling up through the Scale…",
-      "summary_language": "ja",
-      "url": "https://eic.ec.europa.eu/news/european-innovation-council-launches-eur18-billion-funding-2027-2026-11-05_en",
-      "first_seen": "2026-11-06T06:56:41+09:00",
-      "status": "New"
-    },
-    {
-      "id": "0c7ed8960a3f57b6789fbb4f",
-      "published_at": "2026-11-05T00:00:00Z",
-      "collected_at_jst": "2026-11-06T06:56:41+09:00",
-      "region": "United States",
-      "country": "United States",
-      "topics": [
-        "Healthcare"
-      ],
-      "article_frames": [
-        "Technology Innovation"
-      ],
-      "innovation_policy": false,
-      "policy_areas": [],
-      "policy_relevance": 0,
-      "source_type": "Government",
-      "source": "NIH News Releases",
-      "organization": "NIH News Releases",
-      "academic_kind": "News & Official Release",
-      "review_status": "",
-      "venue": "",
-      "doi": "",
-      "citation_count": 0,
-      "discovery_method": "Official-site listing and page metadata",
-      "collection_mode": "Daily",
-      "title": "PFASへの曝露、進行性乳がんリスク上昇と関連か",
-      "title_original": "Two ‘forever chemicals’ associated with higher risk of aggressive breast cancer in NIH analysis",
-      "summary": "米NIHの分析で、血中のPFOAとPFOS濃度が高い女性は、エストロゲン受容体陰性乳がんの発症が多いことが示された。環境要因と女性の健康との関連を調べた研究成果である。",
-      "summary_original": "Evidence continues to grow on how environmental factors affect women’s health. Women with higher blood levels of two common per- and polyfluoroalkyl substances , also familiarly known as PFAS, were more likely to develop estrogen receptor-negative, or ER-negative, breast cancer, according to a new study by the National Institutes of Health (NIH), part of the U.S. Department of Health and Human Services (HHS). PFAS are a large group of… The study found that women with higher blood plasma levels of two of these substances, perfluorooctanoic acid (PFOA) and perfluorooctanesulfonic acid (PFOS), were associated with a higher incidence of ER-negative breast cancer. No clear association was observ…",
-      "summary_language": "ja",
-      "url": "https://www.nih.gov/news-events/news-releases/two-forever-chemicals-associated-higher-risk-aggressive-breast-cancer-nih-analysis",
-      "first_seen": "2026-11-06T06:56:41+09:00",
       "status": "New"
     }
   ]
