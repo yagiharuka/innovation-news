@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "review_version": "tech-innovation-v6",
-  "updated_at": "2026-12-18T15:01:11Z",
-  "updated_at_jst": "2026-12-19T00:01:11+09:00",
+  "updated_at": "2026-12-18T19:44:52Z",
+  "updated_at_jst": "2026-12-19T04:44:52+09:00",
   "status": "completed",
   "backlog_status": "in_progress",
   "selected": 2,
@@ -38,7 +38,7 @@
   "academic_refresh": {
     "targets": 1,
     "attempted": 1,
-    "restored": 1,
-    "errors": 0
+    "restored": 0,
+    "errors": 1
   }
 }
