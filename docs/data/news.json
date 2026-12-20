@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "updated_at": "2026-12-19T20:18:09Z",
-  "updated_at_jst": "2026-12-20T05:18:09+09:00",
+  "updated_at": "2026-12-20T07:40:36Z",
+  "updated_at_jst": "2026-12-20T16:40:36+09:00",
   "source_policy": "Government, official company, established policy institute, major or specialist media, leading scientific publications, and clearly labeled scholarly records from OpenAlex, arXiv, and official scholarly endpoints.",
   "history_windows": {
     "innovation_policy_days": 365,
@@ -8916,6 +8916,41 @@
       "status": "New"
     },
     {
+      "id": "e3039de1403b32d3a3d99e5b",
+      "published_at": "2026-12-16T00:00:00Z",
+      "collected_at_jst": "2026-12-20T16:40:36+09:00",
+      "region": "Global",
+      "country": "Global",
+      "topics": [
+        "Robotics",
+        "Artificial Intelligence"
+      ],
+      "article_frames": [
+        "Technology Innovation"
+      ],
+      "innovation_policy": false,
+      "policy_areas": [],
+      "policy_relevance": 0,
+      "source_type": "Preprint",
+      "source": "Zenodo (CERN European Organization for Nuclear Research)",
+      "organization": "European Organization for Nuclear Research",
+      "academic_kind": "Preprint",
+      "review_status": "Not peer reviewed",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "https://doi.org/10.5281/zenodo.25274241",
+      "citation_count": 1,
+      "discovery_method": "OpenAlex",
+      "collection_mode": "Weekly",
+      "title": "ロボットが既存の制御技能を適応学習するフレームワークを提案",
+      "title_original": "Proposing Embodied Post-Training: A Framework for Robot Learning through Controller Adaptation",
+      "summary": "プレプリントは、制御器の実行ロジックを固定したままロボットが技能を適応させるEmbodied Post-Trainingを提案した。シミュレーションでは、設定の保存・再検証と再利用により、四脚ロボットの後続タスクで必要な相互作用回数を削減した。",
+      "summary_original": "OpenAlex research topics: Reinforcement Learning in Robotics; Robot Manipulation and Learning; AI-based Problem Solving and Planning; robot learning; controller adaptation; skill reuse; controller tuning; revalidation; quadruped robot; humanoid robots; robot manipulators; reinforcement learning from demonstration",
+      "summary_language": "ja",
+      "url": "https://doi.org/10.5281/zenodo.25274241",
+      "first_seen": "2026-12-20T16:40:36+09:00",
+      "status": "New"
+    },
+    {
       "id": "f1ddb45a35d109009ee55b26",
       "published_at": "2026-12-16T00:00:00Z",
       "collected_at_jst": "2026-12-20T05:12:38+09:00",
@@ -11151,6 +11186,77 @@
       "summary_language": "ja",
       "url": "https://www.statnews.com/2026/12/15/biotech-news-novartis-drug-cleared-for-severe-autoimmune-disease/?utm_campaign=rss",
       "first_seen": "2026-12-16T10:33:10+09:00",
+      "status": "New"
+    },
+    {
+      "id": "3eb39eabb02a348e9db7a4c0",
+      "published_at": "2026-12-15T15:27:56Z",
+      "collected_at_jst": "2026-12-20T16:40:36+09:00",
+      "region": "Asia",
+      "country": "Global",
+      "topics": [
+        "Fusion Energy"
+      ],
+      "article_frames": [
+        "Innovation Policy"
+      ],
+      "innovation_policy": true,
+      "policy_areas": [
+        "Regulation & Governance",
+        "National Programs & Strategy"
+      ],
+      "policy_relevance": 5,
+      "source_type": "Industry Association",
+      "source": "Fusion Industry Association",
+      "organization": "Fusion Industry Association",
+      "academic_kind": "News & Official Release",
+      "review_status": "",
+      "venue": "",
+      "doi": "",
+      "citation_count": 0,
+      "discovery_method": "feed",
+      "collection_mode": "Weekly",
+      "title": "日本、核融合エネルギー促進法を成立",
+      "title_original": "Japan Passes Fusion Energy Promotion Act",
+      "summary": "日本は12月11日、核融合エネルギー促進法を成立させた。同法は核融合をエネルギー安全保障と産業競争力に資する技術と位置付け、核分裂とは異なる規制上の区分を設ける。",
+      "summary_original": "On December 11, Japan passed the Fusion Energy Promotion Act, recognizing fusion’s ability to strengthen Japan’s energy security and industrial competitiveness, and establishing a distinction between fusion and fission regulation. The post Japan Passes Fusion Energy Promotion Act appeared first on Fusion Industry Association .",
+      "summary_language": "ja",
+      "url": "https://www.fusionindustryassociation.org/japan-passes-fusion-energy-promotion-act/?utm_source=rss&utm_medium=rss&utm_campaign=japan-passes-fusion-energy-promotion-act",
+      "first_seen": "2026-12-20T16:40:36+09:00",
+      "status": "New"
+    },
+    {
+      "id": "db340446e2bfaed0ae165b47",
+      "published_at": "2026-12-15T15:08:08Z",
+      "collected_at_jst": "2026-12-20T16:40:36+09:00",
+      "region": "Global",
+      "country": "Global",
+      "topics": [
+        "Fusion Energy"
+      ],
+      "article_frames": [
+        "Technology Innovation"
+      ],
+      "innovation_policy": false,
+      "policy_areas": [],
+      "policy_relevance": 0,
+      "source_type": "Industry Association",
+      "source": "Fusion Industry Association",
+      "organization": "Fusion Industry Association",
+      "academic_kind": "News & Official Release",
+      "review_status": "",
+      "venue": "",
+      "doi": "",
+      "citation_count": 0,
+      "discovery_method": "feed",
+      "collection_mode": "Weekly",
+      "title": "SHINE、核融合発電への道に向け3億1,700万ドルを調達",
+      "title_original": "SHINE raises over $300M for its path to fusion power",
+      "summary": "SHINEは、核融合を利用した医療用同位体生産と燃料リサイクル技術の開発に向け、3億1,700万ドルを調達した。近期の商業用途を通じて技術を改良し、コスト低減と2030年代の核融合エネルギー実現を目指す。",
+      "summary_original": "SHINE raised $317 million to advance its fusion-based medical isotope production and fuel recycling technologies. The company is leveraging near-term commercial applications to refine its technology, reduce costs, and support its goal of delivering fusion energy in the 2030s. The post SHINE raises over $300M for its path to fusion power appeared first on Fusion Industry Association .",
+      "summary_language": "ja",
+      "url": "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/?mc_cid=46875b4396&mc_eid=01cd8fe465#new_tab&utm_source=rss&utm_medium=rss&utm_campaign=shine-raises-over-300m-for-its-path-to-fusion-power",
+      "first_seen": "2026-12-20T16:40:36+09:00",
       "status": "New"
     },
     {
@@ -86183,110 +86289,6 @@
       "summary_original": "Policymakers have recently proposed requiring “AI kill switches” to quickly stop an AI system or limit the impact of a harmful or unwanted AI incident. This piece describes different potential implementations of AI kill switches at each layer of the AI stack and offers key takeaways for policymakers. If an AI system was causing a hazardous incident, could that system be “shut off,” stopping the event in its tracks? This question has been circulating through policy discussions across the United States. But what exactly is an AI kill switch, and how would one work in practice? In this piece, we break down the concept and share key takeaways for policymake… Kill switches or emergency shutdown…",
       "summary_language": "ja",
       "url": "https://cset.georgetown.edu/article/ai-kill-switches-what-policymakers-should-know/",
-      "first_seen": "2026-11-13T04:50:37+09:00",
-      "status": "New"
-    },
-    {
-      "id": "29931d94566966e2ec6c917a",
-      "published_at": "2026-11-12T16:54:22Z",
-      "collected_at_jst": "2026-11-13T04:50:37+09:00",
-      "region": "EU & Europe",
-      "country": "European Patent Organisation",
-      "topics": [],
-      "article_frames": [
-        "Innovation Policy"
-      ],
-      "innovation_policy": true,
-      "policy_areas": [
-        "Patents & Intellectual Property"
-      ],
-      "policy_relevance": 4,
-      "source_type": "Intergovernmental",
-      "source": "European Patent Office News",
-      "organization": "European Patent Office News",
-      "academic_kind": "News & Official Release",
-      "review_status": "",
-      "venue": "",
-      "doi": "",
-      "citation_count": 0,
-      "discovery_method": "feed",
-      "collection_mode": "Daily",
-      "title": "EPOとCPVO、植物イノベーションに関する協力協定を10年間延長",
-      "title_original": "EPO and CPVO extend their co-operation agreement",
-      "summary": "欧州特許庁（EPO）とコミュニティ植物品種庁（CPVO）は、植物イノベーションに関する協力協定をさらに10年間延長した。両機関の実務に関する相互理解を深める枠組みで、2026年11月10日に更新協定へ署名した。",
-      "summary_original": "EPO Vice-President Steve Rowan and CPVO President Francesco Mattina sign the renewed co-operation agreement supporting plant innovation at the new CPVO headquarters in Angers on 10 November 2026. Photo courtesy of CPVO. The EPO and the Community Plant Variety Office (CPVO) have extended their co-operation agreement for a further ten years, reaffirming their shared commitment to collaboration. The renewed agreement was signed by EPO Vice-President for the Patent Granting Process Steve Rowan and CPVO President Francesco Mattina on 10 November, on the occasion of the inaugura… The partnership, which began in 2016, has strengthened mutual understanding of the two offices’ practices through regu…",
-      "summary_language": "ja",
-      "url": "https://www.epo.org/en/news-events/news/epo-and-cpvo-extend-their-co-operation-agreement",
-      "first_seen": "2026-11-13T04:50:37+09:00",
-      "status": "New"
-    },
-    {
-      "id": "c74d3075fec1a4388f66a662",
-      "published_at": "2026-11-12T16:26:17Z",
-      "collected_at_jst": "2026-11-13T04:50:37+09:00",
-      "region": "Global",
-      "country": "United States",
-      "topics": [
-        "Healthcare"
-      ],
-      "article_frames": [
-        "Innovation Policy"
-      ],
-      "innovation_policy": true,
-      "policy_areas": [
-        "Regulation & Governance"
-      ],
-      "policy_relevance": 4,
-      "source_type": "Major Media",
-      "source": "Fierce Biotech",
-      "organization": "Fierce Biotech",
-      "academic_kind": "News & Official Release",
-      "review_status": "",
-      "venue": "",
-      "doi": "",
-      "citation_count": 0,
-      "discovery_method": "feed",
-      "collection_mode": "Daily",
-      "title": "FDA、医薬品の迅速審査制度と審査結果文書の公表を停止か",
-      "title_original": "FDA appears to pause controversial speedy review program, complete response letter disclosures",
-      "summary": "FDAは、国家的優先事項を支援する医薬品・企業の審査を短縮するCommissioner’s National Priority Voucher制度を停止したもようだ。また、医薬品審査のcomplete response letterの公表も停止したと報じられている。",
-      "summary_original": "The FDA has quietly shelved the Commissioner’s National Priority Voucher (CNPV) pilot program, a controversial speedy review process launched by former agency head Marty Makary, M.D., Reuters reports , citing six sources familiar with the matter, as well as internal documents. Meanwhile, the FDA also appears to have paused publishing complete response letters after briefly halting—and then resuming—the practice in July. The CNPV was designed to accelerate reviews for drugs and companies that support U.S. national interests, such as meeting large unmet medical needs and onshoring of development and manufacturing. The ultra-accelerated process shortens the FDA’s review from the regular 10 mon…",
-      "summary_language": "ja",
-      "url": "https://www.fiercebiotech.com/pharma/fda-appears-pause-controversial-speedy-review-program-complete-response-letter-disclosures",
-      "first_seen": "2026-11-13T04:50:37+09:00",
-      "status": "New"
-    },
-    {
-      "id": "62d4f4914a5206b2b443bc7d",
-      "published_at": "2026-11-12T16:04:53Z",
-      "collected_at_jst": "2026-11-13T04:50:37+09:00",
-      "region": "Asia",
-      "country": "India",
-      "topics": [
-        "Fusion Energy"
-      ],
-      "article_frames": [
-        "Technology Innovation"
-      ],
-      "innovation_policy": false,
-      "policy_areas": [],
-      "policy_relevance": 0,
-      "source_type": "Major Media",
-      "source": "The Hindu Sci-Tech",
-      "organization": "The Hindu Sci-Tech",
-      "academic_kind": "News & Official Release",
-      "review_status": "",
-      "venue": "",
-      "doi": "",
-      "citation_count": 0,
-      "discovery_method": "feed",
-      "collection_mode": "Daily",
-      "title": "ISRO、PSLV第3段の地上静荷重試験に成功",
-      "title_original": "ISRO successfully carries out ground static test of PSLV third stage",
-      "summary": "インド宇宙研究機関（ISRO）は、設計余裕、原材料の受入基準、組立手順、品質検査を包括的に見直したPSLV第3段について、地上静荷重試験を実施し成功させた。",
-      "summary_original": "The configuration of the third stage was revisited comprehensively with respect to the design margins, raw material acceptance criteria, assembly procedures, and the quality checks that were followed so far",
-      "summary_language": "ja",
-      "url": "https://www.thehindu.com/sci-tech/science/isro-successfully-carries-out-ground-static-test-of-pslv-third-stage/article71694068.ece",
       "first_seen": "2026-11-13T04:50:37+09:00",
       "status": "New"
     }
