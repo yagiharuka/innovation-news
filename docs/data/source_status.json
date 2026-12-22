@@ -1,19 +1,19 @@
 {
   "schema_version": 3,
-  "updated_at": "2026-12-21T18:52:06Z",
+  "updated_at": "2026-12-22T21:24:34Z",
   "summary": {
     "checked": 305,
     "succeeded": 266,
     "failed": 39,
-    "entries_seen": 117568,
-    "entries_kept": 673
+    "entries_seen": 111103,
+    "entries_kept": 676
   },
   "current_run": {
     "checked": 298,
     "succeeded": 259,
     "failed": 39,
-    "entries_seen": 117174,
-    "entries_kept": 643
+    "entries_seen": 110709,
+    "entries_kept": 646
   },
   "coverage_summary": {
     "registered": 305,
@@ -35,8 +35,8 @@
       "detail": "",
       "entries_seen": 20,
       "entries_kept": 8,
-      "elapsed_seconds": 0.85,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.83,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "BBC Science & Environment",
@@ -50,10 +50,10 @@
       "topic_tags": [],
       "status": "ok",
       "detail": "",
-      "entries_seen": 42,
-      "entries_kept": 0,
-      "elapsed_seconds": 1.73,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_seen": 41,
+      "entries_kept": 2,
+      "elapsed_seconds": 1.2,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "BBC Technology",
@@ -68,9 +68,9 @@
       "status": "ok",
       "detail": "",
       "entries_seen": 21,
-      "entries_kept": 6,
-      "elapsed_seconds": 0.75,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_kept": 5,
+      "elapsed_seconds": 1.16,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "The New York Times Technology",
@@ -84,10 +84,10 @@
       "topic_tags": [],
       "status": "ok",
       "detail": "",
-      "entries_seen": 33,
+      "entries_seen": 35,
       "entries_kept": 8,
-      "elapsed_seconds": 0.86,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.76,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "The New York Times Science",
@@ -101,10 +101,10 @@
       "topic_tags": [],
       "status": "ok",
       "detail": "",
-      "entries_seen": 29,
-      "entries_kept": 3,
+      "entries_seen": 25,
+      "entries_kept": 6,
       "elapsed_seconds": 0.76,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "NISTEP Updates",
@@ -116,12 +116,12 @@
       "coverage_tier": "S",
       "cadence": "daily",
       "topic_tags": [],
-      "status": "error",
-      "detail": "SSLError: HTTPSConnectionPool(host='www.nistep.go.jp', port=443): Max retries exceeded with url: /feed (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))",
-      "entries_seen": 0,
-      "entries_kept": 0,
-      "elapsed_seconds": 0.88,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "status": "ok",
+      "detail": "",
+      "entries_seen": 15,
+      "entries_kept": 1,
+      "elapsed_seconds": 3.28,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "The Guardian Technology",
@@ -153,9 +153,9 @@
       "status": "ok",
       "detail": "",
       "entries_seen": 10,
-      "entries_kept": 3,
-      "elapsed_seconds": 0.48,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_kept": 5,
+      "elapsed_seconds": 1.23,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "IEEE Spectrum",
@@ -170,9 +170,9 @@
       "status": "ok",
       "detail": "",
       "entries_seen": 30,
-      "entries_kept": 3,
-      "elapsed_seconds": 0.46,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_kept": 4,
+      "elapsed_seconds": 0.52,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Nature",
@@ -187,9 +187,9 @@
       "status": "ok",
       "detail": "",
       "entries_seen": 75,
-      "entries_kept": 5,
-      "elapsed_seconds": 0.19,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_kept": 6,
+      "elapsed_seconds": 0.27,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Science",
@@ -205,8 +205,8 @@
       "detail": "listing: HTTPError: 403 Client Error: Forbidden for url: https://www.science.org/news/latest-news; sitemap: https://www.science.org/sitemap_index.xml: HTTPError: 403 Client Error: Forbidden for url: https://www.science.org/sitemap_index.xml",
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 0.79,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.89,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "South China Morning Post Technology",
@@ -222,8 +222,8 @@
       "detail": "",
       "entries_seen": 50,
       "entries_kept": 8,
-      "elapsed_seconds": 1.53,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.11,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "The National Technology",
@@ -237,10 +237,10 @@
       "topic_tags": [],
       "status": "ok",
       "detail": "",
-      "entries_seen": 3,
-      "entries_kept": 3,
-      "elapsed_seconds": 0.46,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_seen": 8,
+      "entries_kept": 6,
+      "elapsed_seconds": 0.28,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Brookings TechTank",
@@ -264,9 +264,9 @@
       "status": "ok",
       "detail": "",
       "entries_seen": 4,
-      "entries_kept": 2,
-      "elapsed_seconds": 0.18,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_kept": 0,
+      "elapsed_seconds": 0.45,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "CSIS Analysis",
@@ -291,8 +291,8 @@
       "detail": "",
       "entries_seen": 10,
       "entries_kept": 0,
-      "elapsed_seconds": 0.15,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.29,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "RAND Corporation",
@@ -316,9 +316,9 @@
       "status": "ok",
       "detail": "",
       "entries_seen": 20,
-      "entries_kept": 2,
-      "elapsed_seconds": 0.24,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_kept": 4,
+      "elapsed_seconds": 0.27,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "ITIF Publications",
@@ -342,9 +342,9 @@
       "status": "ok",
       "detail": "",
       "entries_seen": 82,
-      "entries_kept": 5,
-      "elapsed_seconds": 1.78,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_kept": 4,
+      "elapsed_seconds": 3.03,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "CSET",
@@ -368,9 +368,9 @@
       "status": "ok",
       "detail": "",
       "entries_seen": 10,
-      "entries_kept": 1,
-      "elapsed_seconds": 0.33,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_kept": 0,
+      "elapsed_seconds": 0.17,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Bruegel",
@@ -395,8 +395,8 @@
       "detail": "listing: HTTPError: 403 Client Error: Forbidden for url: https://www.bruegel.org/publications/analyses; sitemap: https://www.bruegel.org/sitemap.xml: HTTPError: 403 Client Error: Forbidden for url: https://www.bruegel.org/sitemap.xml",
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 0.41,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.61,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "MERICS",
@@ -419,10 +419,10 @@
       ],
       "status": "ok",
       "detail": "",
-      "entries_seen": 103,
-      "entries_kept": 7,
-      "elapsed_seconds": 4.75,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_seen": 102,
+      "entries_kept": 5,
+      "elapsed_seconds": 4.53,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "National Science Foundation News",
@@ -438,8 +438,8 @@
       "detail": "",
       "entries_seen": 15,
       "entries_kept": 0,
-      "elapsed_seconds": 0.14,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.25,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "NIST News",
@@ -454,9 +454,9 @@
       "status": "ok",
       "detail": "",
       "entries_seen": 40,
-      "entries_kept": 1,
-      "elapsed_seconds": 0.33,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_kept": 0,
+      "elapsed_seconds": 0.25,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "NIH News Releases",
@@ -475,8 +475,8 @@
       "detail": "listing: HTTPError: 403 Client Error: Forbidden for url: https://www.nih.gov/news-events/news-releases; sitemap: https://www.nih.gov/sitemap.xml: HTTPError: 403 Client Error: Forbidden for url: https://www.nih.gov/sitemap.xml",
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 0.38,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.17,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "DOE Office of Science News",
@@ -494,8 +494,8 @@
       "detail": "",
       "entries_seen": 10,
       "entries_kept": 0,
-      "elapsed_seconds": 0.26,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.12,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "European Commission Research & Innovation",
@@ -510,9 +510,9 @@
       "status": "ok",
       "detail": "",
       "entries_seen": 60,
-      "entries_kept": 8,
-      "elapsed_seconds": 4.59,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_kept": 0,
+      "elapsed_seconds": 4.83,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "UK DSIT",
@@ -527,9 +527,9 @@
       "status": "ok",
       "detail": "",
       "entries_seen": 20,
-      "entries_kept": 4,
-      "elapsed_seconds": 2.54,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_kept": 2,
+      "elapsed_seconds": 0.79,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "METI Press Releases",
@@ -543,10 +543,10 @@
       "topic_tags": [],
       "status": "ok",
       "detail": "",
-      "entries_seen": 986,
+      "entries_seen": 990,
       "entries_kept": 0,
-      "elapsed_seconds": 8.87,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 11.53,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "WHO News",
@@ -564,8 +564,8 @@
       "detail": "",
       "entries_seen": 83,
       "entries_kept": 0,
-      "elapsed_seconds": 2.43,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 3.13,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "IEA News",
@@ -581,8 +581,8 @@
       "detail": "listing: HTTPError: 403 Client Error: Forbidden for url: https://www.iea.org/news; sitemap: https://www.iea.org/sitemap.xml: HTTPError: 403 Client Error: Forbidden for url: https://www.iea.org/sitemap.xml",
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 1.05,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.7,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "OECD Newsroom",
@@ -636,8 +636,8 @@
       },
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 17.55,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 15.72,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "OECD STI Publications & Indicators",
@@ -682,8 +682,8 @@
       },
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 2.62,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 4.89,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Google AI",
@@ -701,8 +701,8 @@
       "detail": "",
       "entries_seen": 20,
       "entries_kept": 1,
-      "elapsed_seconds": 1.77,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 2.92,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "NVIDIA Blog",
@@ -721,8 +721,8 @@
       "detail": "",
       "entries_seen": 18,
       "entries_kept": 0,
-      "elapsed_seconds": 0.82,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.46,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Intel Newsroom",
@@ -740,8 +740,8 @@
       "detail": "HTTPError: 404 Client Error: Not Found for url: https://www.intel.com/content/www/us/en/404.html?ref=https://newsroom.intel.com/feed",
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 1.22,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.5,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "IBM Research",
@@ -760,8 +760,8 @@
       "detail": "",
       "entries_seen": 134,
       "entries_kept": 1,
-      "elapsed_seconds": 2.1,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 2.88,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Microsoft Research",
@@ -780,8 +780,8 @@
       "detail": "",
       "entries_seen": 10,
       "entries_kept": 0,
-      "elapsed_seconds": 1.01,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.51,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Samsung Global Newsroom",
@@ -800,8 +800,8 @@
       "detail": "official listing through Jina; original publisher URLs retained; detail_pages=0",
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 4.11,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 4.73,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Anthropic News",
@@ -817,10 +817,10 @@
       ],
       "status": "ok",
       "detail": "",
-      "entries_seen": 187,
-      "entries_kept": 4,
-      "elapsed_seconds": 1.87,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_seen": 188,
+      "entries_kept": 3,
+      "elapsed_seconds": 2.57,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Google DeepMind Blog",
@@ -839,9 +839,9 @@
       "status": "ok",
       "detail": "",
       "entries_seen": 100,
-      "entries_kept": 0,
-      "elapsed_seconds": 0.64,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_kept": 1,
+      "elapsed_seconds": 2.09,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Meta AI Blog",
@@ -859,8 +859,8 @@
       "detail": "",
       "entries_seen": 86,
       "entries_kept": 0,
-      "elapsed_seconds": 3.22,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 4.31,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Amazon Science",
@@ -877,11 +877,11 @@
         "Quantum"
       ],
       "status": "ok",
-      "detail": "official sitemap fallback: 4; Listing reachable; no collectable article links found",
-      "entries_seen": 624,
-      "entries_kept": 0,
-      "elapsed_seconds": 1.14,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "detail": "",
+      "entries_seen": 260,
+      "entries_kept": 1,
+      "elapsed_seconds": 1.32,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Mistral AI News",
@@ -897,10 +897,10 @@
       ],
       "status": "ok",
       "detail": "",
-      "entries_seen": 184,
+      "entries_seen": 185,
       "entries_kept": 0,
-      "elapsed_seconds": 4.46,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 4.65,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Boston Dynamics Blog",
@@ -919,8 +919,8 @@
       "detail": "",
       "entries_seen": 198,
       "entries_kept": 0,
-      "elapsed_seconds": 1.73,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 2.35,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Toyota Research Institute News",
@@ -939,8 +939,8 @@
       "detail": "listing: HTTPError: 403 Client Error: Forbidden for url: https://www.tri.global/news; sitemap: https://www.tri.global/sitemap.xml: HTTPError: 403 Client Error: Forbidden for url: https://www.tri.global/sitemap.xml",
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 0.25,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.36,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "ABB Robotics News",
@@ -959,8 +959,8 @@
       "detail": "official ABB Robotics NewsBank JSON API",
       "entries_seen": 12,
       "entries_kept": 0,
-      "elapsed_seconds": 1.03,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.94,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "FANUC America Press Releases",
@@ -979,8 +979,8 @@
       "detail": "",
       "entries_seen": 276,
       "entries_kept": 0,
-      "elapsed_seconds": 10.15,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 8.84,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "TSMC News",
@@ -995,11 +995,11 @@
         "Semiconductors & Telecom"
       ],
       "status": "error",
-      "detail": "listing: HTTPError: 403 Client Error: Forbidden for url: https://pr.tsmc.com/english/latest-news; sitemap: https://pr.tsmc.com/sitemap.xml: HTTPError: 403 Client Error: Forbidden for url: https://pr.tsmc.com/sitemap.xml",
+      "detail": "listing: HTTPError: 403 Client Error: Forbidden for url: https://pr.tsmc.com/english/latest-news; sitemap: https://pr.tsmc.com/english/sitemap.xml: HTTPError: 403 Client Error: Forbidden for url: https://pr.tsmc.com/english/sitemap.xml",
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 0.64,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.21,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "ASML News",
@@ -1015,10 +1015,10 @@
       ],
       "status": "ok",
       "detail": "listing: HTTPError: 403 Client Error: Forbidden for url: https://investor.asml.com/news/press-releases-and-announcements; official sitemap fallback: 3",
-      "entries_seen": 1265,
+      "entries_seen": 1267,
       "entries_kept": 0,
-      "elapsed_seconds": 2.07,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 2.09,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "SK hynix Newsroom",
@@ -1037,8 +1037,8 @@
       "detail": "official sitemap fallback: 4; Listing reachable; no collectable article links found",
       "entries_seen": 1863,
       "entries_kept": 0,
-      "elapsed_seconds": 1.88,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 2.03,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Arm Newsroom",
@@ -1057,8 +1057,8 @@
       "detail": "official sitemap fallback: 4; Listing reachable; no collectable article links found",
       "entries_seen": 576,
       "entries_kept": 0,
-      "elapsed_seconds": 2.52,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.74,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Qualcomm News",
@@ -1077,8 +1077,8 @@
       "detail": "official sitemap fallback: 1; Listing reachable; no collectable article links found",
       "entries_seen": 10660,
       "entries_kept": 0,
-      "elapsed_seconds": 4.52,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.56,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Ericsson Press Releases",
@@ -1096,8 +1096,8 @@
       "detail": "listing: HTTPError: 403 Client Error: Forbidden for url: https://www.ericsson.com/en/newsroom; sitemap: https://www.ericsson.com/sitemap.xml: HTTPError: 403 Client Error: Forbidden for url: https://www.ericsson.com/sitemap.xml",
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 0.4,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.23,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Nokia Newsroom",
@@ -1116,8 +1116,8 @@
       "detail": "",
       "entries_seen": 244,
       "entries_kept": 0,
-      "elapsed_seconds": 7.35,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 9.94,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "NTT R&D News",
@@ -1135,10 +1135,10 @@
       ],
       "status": "ok",
       "detail": "",
-      "entries_seen": 740,
-      "entries_kept": 5,
-      "elapsed_seconds": 5.52,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_seen": 739,
+      "entries_kept": 6,
+      "elapsed_seconds": 5.57,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Rapidus News",
@@ -1156,8 +1156,8 @@
       "detail": "official sitemap fallback: 4; Listing reachable; no collectable article links found",
       "entries_seen": 224,
       "entries_kept": 0,
-      "elapsed_seconds": 6.33,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 6.77,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Quantinuum News",
@@ -1175,8 +1175,8 @@
       "detail": "",
       "entries_seen": 115,
       "entries_kept": 0,
-      "elapsed_seconds": 0.78,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.92,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "IonQ News",
@@ -1192,10 +1192,10 @@
       ],
       "status": "ok",
       "detail": "official sitemap fallback: 1; Listing reachable; no collectable article links found",
-      "entries_seen": 674,
+      "entries_seen": 675,
       "entries_kept": 0,
-      "elapsed_seconds": 1.36,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.77,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Commonwealth Fusion Systems News",
@@ -1213,8 +1213,8 @@
       "detail": "",
       "entries_seen": 58,
       "entries_kept": 0,
-      "elapsed_seconds": 0.73,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.5,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Helion Energy News",
@@ -1232,8 +1232,8 @@
       "detail": "",
       "entries_seen": 79,
       "entries_kept": 0,
-      "elapsed_seconds": 0.9,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 2.14,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Tokamak Energy News",
@@ -1251,8 +1251,8 @@
       "detail": "official sitemap fallback: 4; Listing reachable; no collectable article links found",
       "entries_seen": 399,
       "entries_kept": 0,
-      "elapsed_seconds": 2.82,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 2.96,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Kyoto Fusioneering News",
@@ -1268,10 +1268,10 @@
       ],
       "status": "ok",
       "detail": "",
-      "entries_seen": 122,
-      "entries_kept": 0,
-      "elapsed_seconds": 1.7,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_seen": 123,
+      "entries_kept": 1,
+      "elapsed_seconds": 2.22,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Moderna Media Center",
@@ -1290,8 +1290,8 @@
       "detail": "official listing through Jina; original publisher URLs retained; detail_pages=0",
       "entries_seen": 28,
       "entries_kept": 0,
-      "elapsed_seconds": 0.6,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.8,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "BioNTech Press Releases",
@@ -1310,8 +1310,8 @@
       "detail": "official sitemap fallback: 1; Listing reachable; no collectable article links found",
       "entries_seen": 2124,
       "entries_kept": 0,
-      "elapsed_seconds": 1.82,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.9,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Roche Media Releases",
@@ -1328,10 +1328,10 @@
       ],
       "status": "ok",
       "detail": "official sitemap fallback: 3",
-      "entries_seen": 7250,
+      "entries_seen": 7251,
       "entries_kept": 1,
-      "elapsed_seconds": 6.77,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 3.33,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "AstraZeneca Press Releases",
@@ -1350,8 +1350,8 @@
       "detail": "listing: HTTPError: 403 Client Error: Forbidden for url: https://www.astrazeneca.com/media-centre/press-releases.html; sitemap: https://www.astrazeneca.com/sitemap.xml: HTTPError: 403 Client Error: Forbidden for url: https://www.astrazeneca.com/sitemap.xml",
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 0.22,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.35,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Illumina News Center",
@@ -1370,8 +1370,8 @@
       "detail": "",
       "entries_seen": 509,
       "entries_kept": 0,
-      "elapsed_seconds": 6.98,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 8.13,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "SpaceX Updates",
@@ -1390,8 +1390,8 @@
       "detail": "official CMS JSON API",
       "entries_seen": 37,
       "entries_kept": 0,
-      "elapsed_seconds": 0.16,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.08,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Blue Origin News",
@@ -1409,8 +1409,8 @@
       "detail": "listing: HTTPError: 429 Client Error: Too Many Requests for url: https://www.blueorigin.com/news; sitemap: https://www.blueorigin.com/sitemap.xml: HTTPError: 429 Client Error: Too Many Requests for url: https://www.blueorigin.com/sitemap.xml",
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 0.61,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.24,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Rocket Lab Updates",
@@ -1425,11 +1425,11 @@
         "Space"
       ],
       "status": "ok",
-      "detail": "",
-      "entries_seen": 131,
-      "entries_kept": 8,
-      "elapsed_seconds": 0.84,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "detail": "official sitemap fallback: 3; Listing reachable; no collectable article links found",
+      "entries_seen": 1381,
+      "entries_kept": 0,
+      "elapsed_seconds": 0.56,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Astroscale News",
@@ -1447,8 +1447,8 @@
       "detail": "official sitemap fallback: 2; Listing reachable; no collectable article links found",
       "entries_seen": 3690,
       "entries_kept": 0,
-      "elapsed_seconds": 2.45,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 2.69,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "ispace News",
@@ -1466,8 +1466,8 @@
       "detail": "official sitemap fallback: 4; Listing reachable; no collectable article links found",
       "entries_seen": 154,
       "entries_kept": 0,
-      "elapsed_seconds": 6.0,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 6.38,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "ITER News",
@@ -1485,8 +1485,8 @@
       "detail": "official listing through Jina; original publisher URLs retained; detail_pages=0",
       "entries_seen": 197,
       "entries_kept": 0,
-      "elapsed_seconds": 5.71,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 2.81,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Fusion Industry Association",
@@ -1521,8 +1521,8 @@
       "detail": "",
       "entries_seen": 18,
       "entries_kept": 1,
-      "elapsed_seconds": 1.86,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 2.03,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Japan IP Strategy Headquarters",
@@ -1538,8 +1538,8 @@
       "detail": "",
       "entries_seen": 407,
       "entries_kept": 7,
-      "elapsed_seconds": 0.98,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.9,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "JST CRDS STI Policy Reports",
@@ -1564,8 +1564,8 @@
       "detail": "",
       "entries_seen": 517,
       "entries_kept": 8,
-      "elapsed_seconds": 3.21,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 2.1,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "White House OSTP News",
@@ -1581,8 +1581,8 @@
       "detail": "",
       "entries_seen": 198,
       "entries_kept": 8,
-      "elapsed_seconds": 0.79,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.1,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "WIPO News",
@@ -1598,8 +1598,8 @@
       "detail": "",
       "entries_seen": 10,
       "entries_kept": 8,
-      "elapsed_seconds": 2.33,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 2.41,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "European Patent Office News",
@@ -1615,8 +1615,8 @@
       "detail": "",
       "entries_seen": 1041,
       "entries_kept": 8,
-      "elapsed_seconds": 3.7,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 4.91,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "U.S. Treasury R&D Tax Policy",
@@ -1632,8 +1632,8 @@
       "detail": "",
       "entries_seen": 327,
       "entries_kept": 8,
-      "elapsed_seconds": 2.31,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 2.93,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "China State Council Innovation Policies",
@@ -1649,8 +1649,8 @@
       "detail": "",
       "entries_seen": 60,
       "entries_kept": 8,
-      "elapsed_seconds": 5.82,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 5.88,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Korea MSIT Press Releases",
@@ -1668,8 +1668,8 @@
       "detail": "official scripted listing",
       "entries_seen": 10,
       "entries_kept": 8,
-      "elapsed_seconds": 5.45,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 6.6,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "European Innovation Council News",
@@ -1685,8 +1685,8 @@
       "detail": "",
       "entries_seen": 87,
       "entries_kept": 8,
-      "elapsed_seconds": 4.89,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 4.39,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "UAE Advanced Technology Research Council",
@@ -1706,8 +1706,8 @@
       "detail": "official listing through Jina; original publisher URLs retained; detail_pages=8",
       "entries_seen": 43,
       "entries_kept": 10,
-      "elapsed_seconds": 127.16,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 125.08,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Saudi Research, Development and Innovation Authority",
@@ -1723,8 +1723,8 @@
       "detail": "",
       "entries_seen": 68,
       "entries_kept": 0,
-      "elapsed_seconds": 6.14,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 7.03,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Israel Innovation Authority",
@@ -1740,8 +1740,8 @@
       "detail": "",
       "entries_seen": 85,
       "entries_kept": 0,
-      "elapsed_seconds": 3.04,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 3.22,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "UAE Ministry of Industry and Advanced Technology",
@@ -1754,11 +1754,11 @@
       "cadence": "daily",
       "topic_tags": [],
       "status": "error",
-      "detail": "listing: ConnectTimeout: HTTPSConnectionPool(host='moiat.gov.ae', port=443): Max retries exceeded with url: /en/media-center/news (Caused by ConnectTimeoutError(<HTTPSConnection(host='moiat.gov.ae', port=443) at 0x7f3f987bd6a0>, ; sitemap: https://moiat.gov.ae/sitemap.xml: ConnectTimeout: HTTPSConnectionPool(host='moiat.gov.ae', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='moiat.gov.ae', port=",
+      "detail": "listing: ConnectTimeout: HTTPSConnectionPool(host='moiat.gov.ae', port=443): Max retries exceeded with url: /en/media-center/news (Caused by ConnectTimeoutError(<HTTPSConnection(host='moiat.gov.ae', port=443) at 0x7ffa3069c8f0>, ; sitemap: https://moiat.gov.ae/sitemap.xml: ConnectTimeout: HTTPSConnectionPool(host='moiat.gov.ae', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='moiat.gov.ae', port=",
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 31.12,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 31.17,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "KISTEP",
@@ -1783,8 +1783,8 @@
       "detail": "",
       "entries_seen": 95,
       "entries_kept": 0,
-      "elapsed_seconds": 1.45,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.78,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "STEPI",
@@ -1809,8 +1809,8 @@
       "detail": "",
       "entries_seen": 77,
       "entries_kept": 5,
-      "elapsed_seconds": 6.25,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 3.29,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "KIST",
@@ -1833,9 +1833,9 @@
       "status": "ok",
       "detail": "",
       "entries_seen": 259,
-      "entries_kept": 0,
-      "elapsed_seconds": 1.07,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_kept": 1,
+      "elapsed_seconds": 1.42,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "ETRI",
@@ -1856,8 +1856,8 @@
       "detail": "",
       "entries_seen": 150,
       "entries_kept": 4,
-      "elapsed_seconds": 1.54,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.43,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "KEIT",
@@ -1878,11 +1878,11 @@
         "Space"
       ],
       "status": "error",
-      "detail": "ConnectTimeout: HTTPSConnectionPool(host='www.keit.re.kr', port=443): Max retries exceeded with url: /gallery.es?bid=0004&mid=a10202010000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.keit.re.kr', port=443) at 0x7f3f980ad460>, 'Connection to www.keit.re.kr timed out. (connect timeout=8)",
+      "detail": "ConnectTimeout: HTTPSConnectionPool(host='www.keit.re.kr', port=443): Max retries exceeded with url: /gallery.es?bid=0004&mid=a10202010000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.keit.re.kr', port=443) at 0x7ffa2861f350>, 'Connection to www.keit.re.kr timed out. (connect timeout=8)",
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 8.3,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 8.4,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "ITRI",
@@ -1905,8 +1905,8 @@
       "detail": "",
       "entries_seen": 103,
       "entries_kept": 0,
-      "elapsed_seconds": 1.25,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.11,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Taiwan NSTC",
@@ -1931,8 +1931,8 @@
       "detail": "",
       "entries_seen": 175,
       "entries_kept": 3,
-      "elapsed_seconds": 2.05,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 2.22,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "NRF Singapore",
@@ -1956,8 +1956,8 @@
       "detail": "HTTPError: 404 Client Error: Not Found for url: https://www.nrf.gov.sg/resources/press-releases/",
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 0.82,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.83,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "China MOST",
@@ -1982,8 +1982,8 @@
       "detail": "",
       "entries_seen": 22,
       "entries_kept": 0,
-      "elapsed_seconds": 1.57,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 2.53,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Chinese Academy of Sciences",
@@ -2008,8 +2008,8 @@
       "detail": "",
       "entries_seen": 115,
       "entries_kept": 5,
-      "elapsed_seconds": 3.84,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 3.94,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "NSFC",
@@ -2034,8 +2034,8 @@
       "detail": "",
       "entries_seen": 75,
       "entries_kept": 0,
-      "elapsed_seconds": 1.64,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 2.86,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "ISRO",
@@ -2054,10 +2054,10 @@
       ],
       "status": "ok",
       "detail": "",
-      "entries_seen": 316,
+      "entries_seen": 318,
       "entries_kept": 5,
-      "elapsed_seconds": 2.31,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.39,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "CSIRO",
@@ -2082,8 +2082,8 @@
       "detail": "listing: HTTPError: 403 Client Error: Forbidden for url: https://www.csiro.au/en/news/All; sitemap: https://www.csiro.au/sitemap.xml: HTTPError: 403 Client Error: Forbidden for url: https://www.csiro.au/sitemap.xml",
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 0.41,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.55,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Australian Research Council",
@@ -2108,8 +2108,8 @@
       "detail": "official listing through Jina; original publisher URLs retained; detail_pages=0",
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 4.53,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 4.45,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "NRC Canada",
@@ -2133,8 +2133,8 @@
       "detail": "HTTPError: 403 Client Error: Forbidden for url: https://nrc.canada.ca/en/stories",
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 0.13,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.07,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "ISED Canada",
@@ -2156,9 +2156,9 @@
       "status": "ok",
       "detail": "",
       "entries_seen": 50,
-      "entries_kept": 2,
-      "elapsed_seconds": 3.66,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_kept": 3,
+      "elapsed_seconds": 8.59,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "KAUST",
@@ -2183,8 +2183,8 @@
       "detail": "",
       "entries_seen": 200,
       "entries_kept": 5,
-      "elapsed_seconds": 1.33,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.76,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Qatar QRDI Council",
@@ -2207,9 +2207,9 @@
       "status": "ok",
       "detail": "",
       "entries_seen": 89,
-      "entries_kept": 0,
-      "elapsed_seconds": 1.1,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_kept": 2,
+      "elapsed_seconds": 0.98,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "MBZUAI",
@@ -2230,8 +2230,8 @@
       "detail": "HTTPError: 403 Client Error: Forbidden for url: https://mbzuai.ac.ae/",
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 0.29,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.13,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Technology Innovation Institute",
@@ -2253,8 +2253,8 @@
       "detail": "",
       "entries_seen": 81,
       "entries_kept": 5,
-      "elapsed_seconds": 0.88,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.87,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "arXiv",
@@ -2337,11 +2337,11 @@
         "Space"
       ],
       "status": "ok",
-      "detail": "sitemap: https://www.3gpp.org/sitemap.xml: HTTPError: 404 Client Error: Not Found for url: https://www.3gpp.org/sitemap.xml; Listing reachable; no collectable article links found",
+      "detail": "",
       "entries_seen": 285,
-      "entries_kept": 0,
-      "elapsed_seconds": 1.74,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_kept": 3,
+      "elapsed_seconds": 19.56,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "ETSI",
@@ -2362,8 +2362,8 @@
       "detail": "official sitemap fallback: 4; Listing reachable; no collectable article links found",
       "entries_seen": 619,
       "entries_kept": 0,
-      "elapsed_seconds": 6.41,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 6.13,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "O-RAN Alliance",
@@ -2382,8 +2382,8 @@
       "detail": "official sitemap fallback: 1; Listing reachable; no collectable article links found",
       "entries_seen": 510,
       "entries_kept": 0,
-      "elapsed_seconds": 1.14,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.49,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "ITU News",
@@ -2403,9 +2403,9 @@
       "status": "ok",
       "detail": "official listing through Jina; original publisher URLs retained; detail_pages=4",
       "entries_seen": 64,
-      "entries_kept": 3,
-      "elapsed_seconds": 75.87,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_kept": 2,
+      "elapsed_seconds": 86.76,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Semiconductor Engineering",
@@ -2425,8 +2425,8 @@
       "detail": "",
       "entries_seen": 10,
       "entries_kept": 4,
-      "elapsed_seconds": 5.27,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 6.46,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "EE Times",
@@ -2445,10 +2445,10 @@
       ],
       "status": "ok",
       "detail": "official listing through Jina; original publisher URLs retained; detail_pages=4",
-      "entries_seen": 403,
+      "entries_seen": 402,
       "entries_kept": 4,
-      "elapsed_seconds": 31.42,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 28.79,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "EE Times Japan",
@@ -2469,8 +2469,8 @@
       "detail": "",
       "entries_seen": 20,
       "entries_kept": 4,
-      "elapsed_seconds": 2.06,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 2.29,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "The Robot Report",
@@ -2486,12 +2486,12 @@
         "Artificial Intelligence",
         "Semiconductors & Telecom"
       ],
-      "status": "ok",
-      "detail": "",
-      "entries_seen": 15,
-      "entries_kept": 3,
-      "elapsed_seconds": 1.12,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "status": "error",
+      "detail": "HTTPError: 403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/",
+      "entries_seen": 0,
+      "entries_kept": 0,
+      "elapsed_seconds": 0.07,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "STAT Biotech",
@@ -2511,8 +2511,8 @@
       "detail": "",
       "entries_seen": 20,
       "entries_kept": 3,
-      "elapsed_seconds": 0.43,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.34,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Fierce Biotech",
@@ -2532,8 +2532,8 @@
       "detail": "HTTPError: 403 Client Error: Forbidden for url: https://www.fiercebiotech.com/rss/xml",
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 0.12,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.06,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "SpaceNews",
@@ -2551,10 +2551,10 @@
       ],
       "status": "ok",
       "detail": "",
-      "entries_seen": 11,
-      "entries_kept": 0,
-      "elapsed_seconds": 0.1,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_seen": 12,
+      "entries_kept": 2,
+      "elapsed_seconds": 0.34,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Payload",
@@ -2574,8 +2574,8 @@
       "detail": "",
       "entries_seen": 13,
       "entries_kept": 4,
-      "elapsed_seconds": 1.31,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.55,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "The Quantum Insider",
@@ -2595,8 +2595,8 @@
       "detail": "",
       "entries_seen": 10,
       "entries_kept": 4,
-      "elapsed_seconds": 0.64,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.57,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Fusion Energy Insights",
@@ -2635,8 +2635,8 @@
       "detail": "",
       "entries_seen": 63,
       "entries_kept": 4,
-      "elapsed_seconds": 1.02,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.25,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Zap Energy",
@@ -2655,8 +2655,8 @@
       "detail": "",
       "entries_seen": 73,
       "entries_kept": 0,
-      "elapsed_seconds": 0.59,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.5,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "General Fusion",
@@ -2674,8 +2674,8 @@
       "detail": "",
       "entries_seen": 75,
       "entries_kept": 0,
-      "elapsed_seconds": 0.26,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.12,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Type One Energy",
@@ -2695,8 +2695,8 @@
       "detail": "",
       "entries_seen": 88,
       "entries_kept": 4,
-      "elapsed_seconds": 1.05,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.47,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Proxima Fusion",
@@ -2716,8 +2716,8 @@
       "detail": "HTTPError: 404 Client Error: Not Found for url: https://www.proximafusion.com/press-news",
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 0.29,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.16,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Beam Therapeutics",
@@ -2737,7 +2737,7 @@
       "entries_seen": 0,
       "entries_kept": 0,
       "elapsed_seconds": 0.21,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Intellia Therapeutics",
@@ -2756,8 +2756,8 @@
       "detail": "HTTPError: 403 Client Error: Forbidden for url: https://ir.intelliatx.com/news-releases",
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 0.18,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.14,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Recursion",
@@ -2777,8 +2777,8 @@
       "detail": "HTTPError: 403 Client Error: Forbidden for url: https://ir.recursion.com/news-events/press-releases",
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 0.19,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.2,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Isomorphic Labs",
@@ -2798,8 +2798,8 @@
       "detail": "",
       "entries_seen": 80,
       "entries_kept": 4,
-      "elapsed_seconds": 0.15,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.18,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Intuitive Surgical",
@@ -2819,8 +2819,8 @@
       "detail": "",
       "entries_seen": 283,
       "entries_kept": 0,
-      "elapsed_seconds": 2.51,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 2.2,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Axiom Space",
@@ -2841,8 +2841,8 @@
       "detail": "",
       "entries_seen": 139,
       "entries_kept": 4,
-      "elapsed_seconds": 0.14,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.12,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "ICEYE",
@@ -2863,7 +2863,7 @@
       "entries_seen": 124,
       "entries_kept": 4,
       "elapsed_seconds": 0.19,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Sierra Space",
@@ -2884,8 +2884,8 @@
       "detail": "",
       "entries_seen": 211,
       "entries_kept": 4,
-      "elapsed_seconds": 0.93,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.79,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Planet",
@@ -2905,8 +2905,8 @@
       "detail": "",
       "entries_seen": 94,
       "entries_kept": 4,
-      "elapsed_seconds": 0.21,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.2,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Spire Global",
@@ -2926,8 +2926,8 @@
       "detail": "",
       "entries_seen": 10,
       "entries_kept": 0,
-      "elapsed_seconds": 0.23,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.17,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Apple Machine Learning Research",
@@ -2948,8 +2948,8 @@
       "detail": "",
       "entries_seen": 221,
       "entries_kept": 4,
-      "elapsed_seconds": 0.72,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.79,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Cohere",
@@ -2967,8 +2967,8 @@
       "detail": "",
       "entries_seen": 422,
       "entries_kept": 4,
-      "elapsed_seconds": 0.89,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.93,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "xAI",
@@ -2988,8 +2988,8 @@
       "detail": "",
       "entries_seen": 102,
       "entries_kept": 0,
-      "elapsed_seconds": 0.35,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.3,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Figure",
@@ -3008,9 +3008,9 @@
       "status": "ok",
       "detail": "",
       "entries_seen": 43,
-      "entries_kept": 0,
-      "elapsed_seconds": 0.23,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_kept": 1,
+      "elapsed_seconds": 0.09,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Physical Intelligence",
@@ -3029,8 +3029,8 @@
       "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.pi.website/blog",
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 0.16,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.09,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "AMD",
@@ -3050,9 +3050,9 @@
       "status": "ok",
       "detail": "",
       "entries_seen": 91,
-      "entries_kept": 4,
-      "elapsed_seconds": 0.24,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_kept": 2,
+      "elapsed_seconds": 0.23,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Lam Research",
@@ -3071,8 +3071,8 @@
       "detail": "HTTPError: 403 Client Error: Forbidden for url: https://newsroom.lamresearch.com/blog",
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 0.09,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.07,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Micron",
@@ -3091,8 +3091,8 @@
       "detail": "",
       "entries_seen": 30,
       "entries_kept": 0,
-      "elapsed_seconds": 1.1,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.39,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "MediaTek",
@@ -3113,8 +3113,8 @@
       "detail": "",
       "entries_seen": 355,
       "entries_kept": 4,
-      "elapsed_seconds": 0.43,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.48,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Huawei",
@@ -3133,10 +3133,10 @@
       ],
       "status": "ok",
       "detail": "official sitemap fallback: 4; Listing reachable; no collectable article links found",
-      "entries_seen": 503,
+      "entries_seen": 504,
       "entries_kept": 0,
-      "elapsed_seconds": 4.94,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 4.78,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "PsiQuantum",
@@ -3155,8 +3155,8 @@
       "detail": "",
       "entries_seen": 148,
       "entries_kept": 4,
-      "elapsed_seconds": 0.39,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.26,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Rigetti",
@@ -3175,8 +3175,8 @@
       "detail": "HTTPError: 403 Client Error: Forbidden for url: https://investors.rigetti.com/news-events/news-releases/",
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 0.34,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.2,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "D-Wave",
@@ -3195,8 +3195,8 @@
       "detail": "",
       "entries_seen": 183,
       "entries_kept": 0,
-      "elapsed_seconds": 0.59,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.39,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Pasqal",
@@ -3217,8 +3217,8 @@
       "detail": "",
       "entries_seen": 121,
       "entries_kept": 4,
-      "elapsed_seconds": 0.25,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.2,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "QuEra",
@@ -3238,8 +3238,8 @@
       "detail": "",
       "entries_seen": 211,
       "entries_kept": 0,
-      "elapsed_seconds": 0.19,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.4,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "UKRI",
@@ -3264,8 +3264,8 @@
       "detail": "",
       "entries_seen": 20,
       "entries_kept": 0,
-      "elapsed_seconds": 0.69,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.74,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Innovate UK",
@@ -3290,8 +3290,8 @@
       "detail": "",
       "entries_seen": 20,
       "entries_kept": 0,
-      "elapsed_seconds": 0.55,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.63,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "ARIA",
@@ -3315,8 +3315,8 @@
       "detail": "",
       "entries_seen": 48,
       "entries_kept": 0,
-      "elapsed_seconds": 1.37,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.11,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "CORDIS",
@@ -3341,8 +3341,8 @@
       "detail": "",
       "entries_seen": 10,
       "entries_kept": 3,
-      "elapsed_seconds": 4.67,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.43,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "EuroHPC JU",
@@ -3362,8 +3362,8 @@
       "detail": "",
       "entries_seen": 30,
       "entries_kept": 0,
-      "elapsed_seconds": 0.58,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.56,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Chips Joint Undertaking",
@@ -3383,8 +3383,8 @@
       "detail": "",
       "entries_seen": 64,
       "entries_kept": 0,
-      "elapsed_seconds": 1.53,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.99,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "European Quantum Flagship",
@@ -3403,8 +3403,8 @@
       "detail": "",
       "entries_seen": 170,
       "entries_kept": 0,
-      "elapsed_seconds": 2.51,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 2.48,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "EUROfusion",
@@ -3424,8 +3424,8 @@
       "detail": "listing: SSLError: HTTPSConnectionPool(host='euro-fusion.org', port=443): Max retries exceeded with url: /news/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable t; sitemap: https://euro-fusion.org/sitemap.xml: SSLError: HTTPSConnectionPool(host='euro-fusion.org', port=443): Max retries exceeded with url: /sitemap.xml (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_",
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 2.6,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.95,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "ESA",
@@ -3448,8 +3448,8 @@
       "detail": "HTTPError: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 1.14,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.65,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "European Research Council",
@@ -3474,8 +3474,8 @@
       "detail": "",
       "entries_seen": 10,
       "entries_kept": 0,
-      "elapsed_seconds": 0.51,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.39,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "EU Joint Research Centre",
@@ -3500,8 +3500,8 @@
       "detail": "",
       "entries_seen": 30,
       "entries_kept": 2,
-      "elapsed_seconds": 1.64,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.58,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "DARPA",
@@ -3525,8 +3525,8 @@
       "detail": "",
       "entries_seen": 10,
       "entries_kept": 0,
-      "elapsed_seconds": 0.24,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.19,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "ARPA-E",
@@ -3547,8 +3547,8 @@
       "detail": "listing: SSLError: HTTPSConnectionPool(host='arpa-e.energy.gov', port=443): Max retries exceeded with url: /news-and-events/news-and-insights (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certi; sitemap: https://arpa-e.energy.gov/sitemap.xml: SSLError: HTTPSConnectionPool(host='arpa-e.energy.gov', port=443): Max retries exceeded with url: /sitemap.xml (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VER",
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 0.62,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.36,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "IARPA",
@@ -3569,8 +3569,8 @@
       "detail": "official sitemap fallback: 1; Listing reachable; no collectable article links found",
       "entries_seen": 1076,
       "entries_kept": 0,
-      "elapsed_seconds": 1.59,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.81,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "ARPA-H",
@@ -3591,8 +3591,8 @@
       "detail": "",
       "entries_seen": 81,
       "entries_kept": 0,
-      "elapsed_seconds": 1.34,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.94,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Defense Innovation Unit",
@@ -3615,8 +3615,8 @@
       "detail": "",
       "entries_seen": 29,
       "entries_kept": 5,
-      "elapsed_seconds": 1.67,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.68,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "NASA",
@@ -3638,9 +3638,9 @@
       "status": "ok",
       "detail": "",
       "entries_seen": 311,
-      "entries_kept": 4,
-      "elapsed_seconds": 2.23,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_kept": 5,
+      "elapsed_seconds": 1.27,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "CHIPS for America",
@@ -3660,8 +3660,8 @@
       "detail": "",
       "entries_seen": 194,
       "entries_kept": 0,
-      "elapsed_seconds": 1.27,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.43,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "USPTO",
@@ -3679,8 +3679,8 @@
       "detail": "official sitemap fallback: 4; Listing reachable; no collectable article links found",
       "entries_seen": 26600,
       "entries_kept": 0,
-      "elapsed_seconds": 1.22,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.57,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "GAO Science & Technology",
@@ -3705,8 +3705,8 @@
       "detail": "",
       "entries_seen": 30,
       "entries_kept": 0,
-      "elapsed_seconds": 1.01,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.33,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "SBIR.gov",
@@ -3730,8 +3730,8 @@
       "detail": "",
       "entries_seen": 44,
       "entries_kept": 0,
-      "elapsed_seconds": 0.54,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.44,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Congressional Research Service",
@@ -3756,8 +3756,8 @@
       "detail": "HTTPError: 403 Client Error: Forbidden for url: https://www.congress.gov/crs-products",
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 0.29,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.26,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "National Academies STEP",
@@ -3780,8 +3780,8 @@
       "detail": "",
       "entries_seen": 133,
       "entries_kept": 0,
-      "elapsed_seconds": 0.96,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.13,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Federal Register Science & Technology",
@@ -3804,10 +3804,10 @@
       ],
       "status": "ok",
       "detail": "official JSON API",
-      "entries_seen": 89,
+      "entries_seen": 100,
       "entries_kept": 4,
-      "elapsed_seconds": 0.22,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.17,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "QunaSys",
@@ -3826,8 +3826,8 @@
       "detail": "",
       "entries_seen": 99,
       "entries_kept": 4,
-      "elapsed_seconds": 0.9,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.65,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Helical Fusion",
@@ -3845,8 +3845,8 @@
       "detail": "",
       "entries_seen": 273,
       "entries_kept": 0,
-      "elapsed_seconds": 1.08,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.57,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "LINEA Innovations",
@@ -3864,8 +3864,8 @@
       "detail": "",
       "entries_seen": 42,
       "entries_kept": 4,
-      "elapsed_seconds": 1.02,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.45,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "EX-Fusion",
@@ -3884,8 +3884,8 @@
       "detail": "",
       "entries_seen": 73,
       "entries_kept": 4,
-      "elapsed_seconds": 1.21,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.11,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Takeda",
@@ -3905,8 +3905,8 @@
       "detail": "official sitemap fallback: 4; Listing reachable; no collectable article links found",
       "entries_seen": 358,
       "entries_kept": 0,
-      "elapsed_seconds": 1.02,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.98,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Chugai",
@@ -3924,10 +3924,10 @@
       ],
       "status": "ok",
       "detail": "",
-      "entries_seen": 16,
+      "entries_seen": 17,
       "entries_kept": 1,
-      "elapsed_seconds": 1.03,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.86,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Daiichi Sankyo",
@@ -3947,8 +3947,8 @@
       "detail": "official sitemap fallback: 1; Listing reachable; no collectable article links found",
       "entries_seen": 1887,
       "entries_kept": 0,
-      "elapsed_seconds": 1.52,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.92,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Astellas",
@@ -3968,8 +3968,8 @@
       "detail": "HTTPError: 403 Client Error: Forbidden for url: https://newsroom.astellas.com/news",
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 0.16,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.12,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Sysmex R&D",
@@ -3990,8 +3990,8 @@
       "detail": "official sitemap fallback: 1; Listing reachable; no collectable article links found",
       "entries_seen": 2052,
       "entries_kept": 0,
-      "elapsed_seconds": 2.57,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 2.45,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Olympus",
@@ -4011,8 +4011,8 @@
       "detail": "official sitemap fallback: 1; Listing reachable; no collectable article links found",
       "entries_seen": 505,
       "entries_kept": 0,
-      "elapsed_seconds": 0.68,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.29,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Terumo",
@@ -4032,8 +4032,8 @@
       "detail": "HTTPError: 403 Client Error: Forbidden for url: https://www.terumo.com/newsrelease",
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 0.34,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.28,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Interstellar Technologies",
@@ -4052,8 +4052,8 @@
       "detail": "",
       "entries_seen": 51,
       "entries_kept": 1,
-      "elapsed_seconds": 2.81,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 2.89,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Synspective",
@@ -4073,8 +4073,8 @@
       "detail": "HTTPError: 403 Client Error: Forbidden for url: http://www.synspective.com/news/press-release/",
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 0.37,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.25,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Axelspace",
@@ -4094,8 +4094,8 @@
       "detail": "",
       "entries_seen": 195,
       "entries_kept": 4,
-      "elapsed_seconds": 1.1,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.12,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "iQPS",
@@ -4115,8 +4115,8 @@
       "detail": "",
       "entries_seen": 57,
       "entries_kept": 4,
-      "elapsed_seconds": 1.55,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.97,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "IHI",
@@ -4135,10 +4135,10 @@
       ],
       "status": "ok",
       "detail": "",
-      "entries_seen": 257,
+      "entries_seen": 259,
       "entries_kept": 4,
-      "elapsed_seconds": 1.57,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.84,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "ArkEdge Space",
@@ -4158,8 +4158,8 @@
       "detail": "",
       "entries_seen": 376,
       "entries_kept": 4,
-      "elapsed_seconds": 11.49,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 11.61,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "GITAI",
@@ -4179,8 +4179,8 @@
       "detail": "",
       "entries_seen": 37,
       "entries_kept": 0,
-      "elapsed_seconds": 0.24,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.21,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Fujitsu Research",
@@ -4201,8 +4201,8 @@
       "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://global.fujitsu/en-global/pr",
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 0.18,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.36,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "NEC R&D",
@@ -4224,8 +4224,8 @@
       "detail": "official sitemap fallback: 1; Listing reachable; no collectable article links found",
       "entries_seen": 4958,
       "entries_kept": 0,
-      "elapsed_seconds": 2.69,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.56,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Preferred Networks",
@@ -4245,8 +4245,8 @@
       "detail": "",
       "entries_seen": 268,
       "entries_kept": 4,
-      "elapsed_seconds": 0.61,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.82,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Sony AI",
@@ -4266,8 +4266,8 @@
       "detail": "",
       "entries_seen": 65,
       "entries_kept": 0,
-      "elapsed_seconds": 0.41,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.13,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Hitachi R&D",
@@ -4288,8 +4288,8 @@
       "detail": "",
       "entries_seen": 205,
       "entries_kept": 4,
-      "elapsed_seconds": 0.92,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.03,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "三菱電機 R&D",
@@ -4311,8 +4311,8 @@
       "detail": "",
       "entries_seen": 211,
       "entries_kept": 0,
-      "elapsed_seconds": 1.39,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.2,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "SoftBank R&D",
@@ -4333,8 +4333,8 @@
       "detail": "",
       "entries_seen": 12,
       "entries_kept": 0,
-      "elapsed_seconds": 0.64,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.46,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "CyberAgent AI Lab",
@@ -4352,8 +4352,8 @@
       "detail": "",
       "entries_seen": 242,
       "entries_kept": 4,
-      "elapsed_seconds": 0.55,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.75,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "TIER IV",
@@ -4372,9 +4372,9 @@
       "status": "ok",
       "detail": "",
       "entries_seen": 117,
-      "entries_kept": 1,
-      "elapsed_seconds": 1.01,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_kept": 0,
+      "elapsed_seconds": 1.08,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "安川電機",
@@ -4394,8 +4394,8 @@
       "detail": "",
       "entries_seen": 349,
       "entries_kept": 4,
-      "elapsed_seconds": 2.17,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.97,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "川崎重工",
@@ -4416,8 +4416,8 @@
       "detail": "",
       "entries_seen": 132,
       "entries_kept": 4,
-      "elapsed_seconds": 0.21,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.0,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Mujin",
@@ -4436,8 +4436,8 @@
       "detail": "",
       "entries_seen": 152,
       "entries_kept": 4,
-      "elapsed_seconds": 0.32,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.26,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "DENSO",
@@ -4458,8 +4458,8 @@
       "detail": "listing: HTTPError: 403 Client Error: Forbidden for url: https://www.denso.com/global/en/news/newsroom/; sitemap: https://www.denso.com/sitemap.xml: HTTPError: 403 Client Error: Forbidden for url: https://www.denso.com/sitemap.xml",
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 0.41,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.32,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "東京エレクトロン",
@@ -4477,8 +4477,8 @@
       "detail": "",
       "entries_seen": 109,
       "entries_kept": 2,
-      "elapsed_seconds": 1.08,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.45,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Renesas",
@@ -4497,9 +4497,9 @@
       "status": "ok",
       "detail": "",
       "entries_seen": 79,
-      "entries_kept": 4,
-      "elapsed_seconds": 1.34,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_kept": 0,
+      "elapsed_seconds": 0.7,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Kioxia",
@@ -4518,8 +4518,8 @@
       "detail": "official sitemap fallback: 3; Listing reachable; no collectable article links found",
       "entries_seen": 1174,
       "entries_kept": 0,
-      "elapsed_seconds": 2.49,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 3.46,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Sony Semiconductor Solutions",
@@ -4540,8 +4540,8 @@
       "detail": "",
       "entries_seen": 415,
       "entries_kept": 4,
-      "elapsed_seconds": 1.38,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.16,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Advantest",
@@ -4560,8 +4560,8 @@
       "detail": "",
       "entries_seen": 314,
       "entries_kept": 4,
-      "elapsed_seconds": 1.33,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.36,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "SCREEN",
@@ -4580,8 +4580,8 @@
       "detail": "",
       "entries_seen": 172,
       "entries_kept": 0,
-      "elapsed_seconds": 0.32,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.59,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "KDDI総合研究所",
@@ -4602,8 +4602,8 @@
       "detail": "",
       "entries_seen": 10,
       "entries_kept": 0,
-      "elapsed_seconds": 1.0,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.38,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "NEDO ニュース",
@@ -4625,11 +4625,11 @@
         "Space"
       ],
       "status": "ok",
-      "detail": "official sitemap fallback: 1",
-      "entries_seen": 5721,
-      "entries_kept": 0,
-      "elapsed_seconds": 2.7,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "detail": "",
+      "entries_seen": 52,
+      "entries_kept": 6,
+      "elapsed_seconds": 2.13,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "NEDO 公募",
@@ -4654,8 +4654,8 @@
       "detail": "",
       "entries_seen": 52,
       "entries_kept": 6,
-      "elapsed_seconds": 0.77,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.88,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "NEDO グリーンイノベーション基金",
@@ -4674,8 +4674,8 @@
       "detail": "",
       "entries_seen": 52,
       "entries_kept": 1,
-      "elapsed_seconds": 0.75,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.96,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "産総研 お知らせ",
@@ -4700,8 +4700,8 @@
       "detail": "",
       "entries_seen": 20,
       "entries_kept": 0,
-      "elapsed_seconds": 0.58,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.6,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "産総研 研究成果",
@@ -4725,9 +4725,9 @@
       "status": "ok",
       "detail": "",
       "entries_seen": 20,
-      "entries_kept": 1,
-      "elapsed_seconds": 0.94,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_kept": 4,
+      "elapsed_seconds": 2.34,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "理化学研究所",
@@ -4748,9 +4748,9 @@
       "status": "ok",
       "detail": "",
       "entries_seen": 50,
-      "entries_kept": 0,
-      "elapsed_seconds": 0.39,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_kept": 2,
+      "elapsed_seconds": 1.02,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "NICT",
@@ -4771,8 +4771,8 @@
       "detail": "sitemap: https://www.nict.go.jp/sitemap.xml: HTTPError: 404 Client Error: Not Found for url: https://www.nict.go.jp/sitemap.xml; Listing reachable; no collectable article links found",
       "entries_seen": 167,
       "entries_kept": 0,
-      "elapsed_seconds": 2.05,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.94,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "JAXA",
@@ -4791,9 +4791,9 @@
       "status": "ok",
       "detail": "",
       "entries_seen": 20,
-      "entries_kept": 1,
-      "elapsed_seconds": 1.13,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_kept": 2,
+      "elapsed_seconds": 2.09,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "JAXA 宇宙戦略基金",
@@ -4813,8 +4813,8 @@
       "detail": "",
       "entries_seen": 756,
       "entries_kept": 2,
-      "elapsed_seconds": 6.1,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 7.09,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "JST プレスリリース",
@@ -4839,8 +4839,8 @@
       "detail": "",
       "entries_seen": 9,
       "entries_kept": 3,
-      "elapsed_seconds": 1.38,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.92,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Science Japan",
@@ -4863,10 +4863,10 @@
       ],
       "status": "ok",
       "detail": "",
-      "entries_seen": 74,
+      "entries_seen": 72,
       "entries_kept": 6,
-      "elapsed_seconds": 1.78,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 2.25,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "QST",
@@ -4887,8 +4887,8 @@
       "detail": "",
       "entries_seen": 100,
       "entries_kept": 1,
-      "elapsed_seconds": 2.04,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 2.3,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "NIMS",
@@ -4911,8 +4911,8 @@
       "detail": "sitemap: https://www.nims.go.jp/sitemap.xml: HTTPError: 404 Client Error: Not Found for url: https://www.nims.go.jp/sitemap.xml; Listing reachable; no collectable article links found",
       "entries_seen": 227,
       "entries_kept": 0,
-      "elapsed_seconds": 2.42,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 2.63,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "KEK",
@@ -4931,8 +4931,8 @@
       "detail": "official sitemap fallback: 4; Listing reachable; no collectable article links found",
       "entries_seen": 177,
       "entries_kept": 0,
-      "elapsed_seconds": 4.36,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 4.27,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "核融合科学研究所",
@@ -4950,8 +4950,8 @@
       "detail": "official sitemap fallback: 1; Listing reachable; no collectable article links found",
       "entries_seen": 175,
       "entries_kept": 0,
-      "elapsed_seconds": 1.76,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.81,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "JAEA",
@@ -4968,11 +4968,11 @@
         "Robotics"
       ],
       "status": "ok",
-      "detail": "",
+      "detail": "sitemap: https://www.jaea.go.jp/sitemap.xml: HTTPError: 404 Client Error: Not Found for url: https://www.jaea.go.jp/sitemap.xml; Listing reachable; no collectable article links found",
       "entries_seen": 67,
-      "entries_kept": 1,
-      "elapsed_seconds": 1.35,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_kept": 0,
+      "elapsed_seconds": 2.14,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "農研機構",
@@ -4993,8 +4993,8 @@
       "detail": "",
       "entries_seen": 223,
       "entries_kept": 0,
-      "elapsed_seconds": 1.59,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 2.14,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "医薬基盤・健康・栄養研究所",
@@ -5014,8 +5014,8 @@
       "detail": "sitemap: https://www.nibn.go.jp/sitemap.xml: HTTPError: 404 Client Error: Not Found for url: https://www.nibn.go.jp/sitemap.xml; Listing reachable; no collectable article links found",
       "entries_seen": 272,
       "entries_kept": 0,
-      "elapsed_seconds": 1.84,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 2.72,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "国立情報学研究所",
@@ -5032,11 +5032,11 @@
         "Quantum"
       ],
       "status": "ok",
-      "detail": "",
-      "entries_seen": 625,
-      "entries_kept": 1,
-      "elapsed_seconds": 3.29,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "detail": "official sitemap fallback: 1; Listing reachable; no collectable article links found",
+      "entries_seen": 704,
+      "entries_kept": 0,
+      "elapsed_seconds": 4.88,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "文部科学省",
@@ -5057,10 +5057,10 @@
       ],
       "status": "ok",
       "detail": "",
-      "entries_seen": 301,
+      "entries_seen": 303,
       "entries_kept": 6,
-      "elapsed_seconds": 0.98,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.6,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "総務省",
@@ -5079,10 +5079,10 @@
       ],
       "status": "ok",
       "detail": "",
-      "entries_seen": 229,
+      "entries_seen": 231,
       "entries_kept": 6,
-      "elapsed_seconds": 1.11,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.42,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "IPA",
@@ -5100,10 +5100,10 @@
       ],
       "status": "ok",
       "detail": "",
-      "entries_seen": 169,
+      "entries_seen": 171,
       "entries_kept": 5,
-      "elapsed_seconds": 0.61,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.03,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "PMDA",
@@ -5121,10 +5121,10 @@
       ],
       "status": "ok",
       "detail": "",
-      "entries_seen": 603,
+      "entries_seen": 605,
       "entries_kept": 0,
-      "elapsed_seconds": 3.0,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 4.08,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "防衛装備庁",
@@ -5146,8 +5146,8 @@
       "detail": "",
       "entries_seen": 1312,
       "entries_kept": 5,
-      "elapsed_seconds": 1.65,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 2.04,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "SIP",
@@ -5171,8 +5171,8 @@
       "detail": "",
       "entries_seen": 37,
       "entries_kept": 5,
-      "elapsed_seconds": 1.26,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.46,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "ムーンショット型研究開発",
@@ -5195,8 +5195,8 @@
       "detail": "",
       "entries_seen": 32,
       "entries_kept": 5,
-      "elapsed_seconds": 0.96,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.8,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "K Program",
@@ -5219,8 +5219,8 @@
       "detail": "",
       "entries_seen": 9,
       "entries_kept": 3,
-      "elapsed_seconds": 0.67,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.69,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "特許庁",
@@ -5234,10 +5234,10 @@
       "topic_tags": [],
       "status": "ok",
       "detail": "",
-      "entries_seen": 758,
+      "entries_seen": 760,
       "entries_kept": 5,
-      "elapsed_seconds": 2.1,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 2.18,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "INPIT",
@@ -5251,10 +5251,10 @@
       "topic_tags": [],
       "status": "ok",
       "detail": "",
-      "entries_seen": 1885,
+      "entries_seen": 1887,
       "entries_kept": 0,
-      "elapsed_seconds": 4.59,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 6.25,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "J-Fusion",
@@ -5272,8 +5272,8 @@
       "detail": "sitemap: https://jfusion.jp/sitemap.xml: ParseError: no element found: line 1, column 0; Listing reachable; no collectable article links found",
       "entries_seen": 64,
       "entries_kept": 0,
-      "elapsed_seconds": 4.68,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 4.29,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Q-STAR",
@@ -5291,8 +5291,8 @@
       "detail": "listing: HTTPError: 404 Client Error: Not Found for url: https://qstar.jp/archives/about_news; official sitemap fallback: 1",
       "entries_seen": 326,
       "entries_kept": 0,
-      "elapsed_seconds": 1.53,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.61,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "JEITA",
@@ -5309,10 +5309,10 @@
       ],
       "status": "ok",
       "detail": "sitemap: https://www.jeita.or.jp/sitemap.xml: HTTPError: 404 Client Error: Not Found for url: https://www.jeita.or.jp/sitemap.xml; Listing reachable; no collectable article links found",
-      "entries_seen": 261,
+      "entries_seen": 262,
       "entries_kept": 0,
-      "elapsed_seconds": 2.85,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 3.09,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "日本ロボット工業会",
@@ -5331,8 +5331,8 @@
       "detail": "",
       "entries_seen": 84,
       "entries_kept": 1,
-      "elapsed_seconds": 1.79,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 2.17,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "日本バイオ産業人会議",
@@ -5350,8 +5350,8 @@
       "detail": "official sitemap fallback: 4; Listing reachable; no collectable article links found",
       "entries_seen": 104,
       "entries_kept": 0,
-      "elapsed_seconds": 5.23,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 5.81,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "バイオインダストリー協会",
@@ -5370,8 +5370,8 @@
       "detail": "sitemap: https://www.jba.or.jp/sitemap.xml: HTTPError: 404 Client Error: Not Found for url: https://www.jba.or.jp/sitemap.xml; Listing reachable; no collectable article links found",
       "entries_seen": 39,
       "entries_kept": 0,
-      "elapsed_seconds": 1.74,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 2.01,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "日本製薬工業協会",
@@ -5389,9 +5389,9 @@
       "status": "ok",
       "detail": "",
       "entries_seen": 394,
-      "entries_kept": 1,
-      "elapsed_seconds": 2.6,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_kept": 0,
+      "elapsed_seconds": 1.69,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "日本医療機器産業連合会",
@@ -5411,8 +5411,8 @@
       "detail": "sitemap: https://www.jfmda.gr.jp/sitemap.xml: ParseError: junk after document element: line 2, column 0; Listing reachable; no collectable article links found",
       "entries_seen": 17,
       "entries_kept": 0,
-      "elapsed_seconds": 1.99,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 2.34,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "日本航空宇宙工業会",
@@ -5430,8 +5430,8 @@
       "detail": "official sitemap fallback: 4; Listing reachable; no collectable article links found",
       "entries_seen": 38,
       "entries_kept": 0,
-      "elapsed_seconds": 5.52,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 6.97,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Japan Space Systems",
@@ -5450,8 +5450,8 @@
       "detail": "official sitemap fallback: 4",
       "entries_seen": 119,
       "entries_kept": 0,
-      "elapsed_seconds": 5.58,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 7.23,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "日本ディープラーニング協会",
@@ -5469,8 +5469,8 @@
       "detail": "",
       "entries_seen": 143,
       "entries_kept": 0,
-      "elapsed_seconds": 2.13,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 2.27,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "OpenAlex Journal Articles",
@@ -5486,8 +5486,8 @@
       "detail": "",
       "entries_seen": 66,
       "entries_kept": 15,
-      "elapsed_seconds": 3.03,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 2.32,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "OpenAlex Conference Papers",
@@ -5501,10 +5501,10 @@
       "topic_tags": [],
       "status": "ok",
       "detail": "",
-      "entries_seen": 18,
-      "entries_kept": 4,
-      "elapsed_seconds": 1.68,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_seen": 17,
+      "entries_kept": 3,
+      "elapsed_seconds": 1.67,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "OpenAlex Preprints",
@@ -5537,8 +5537,8 @@
       "detail": "listing: HTTPError: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/technology/; sitemap: https://www.reuters.com/arc/outboundfeeds/news-sitemap/?outputType=xml: HTTPError: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 0.28,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.19,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Financial Times Technology",
@@ -5554,8 +5554,8 @@
       "detail": "",
       "entries_seen": 25,
       "entries_kept": 12,
-      "elapsed_seconds": 0.64,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.6,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Wall Street Journal Technology",
@@ -5571,8 +5571,8 @@
       "detail": "",
       "entries_seen": 40,
       "entries_kept": 12,
-      "elapsed_seconds": 0.53,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.4,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Associated Press Technology",
@@ -5588,8 +5588,8 @@
       "detail": "listing: HTTPError: 403 Client Error: Forbidden for url: https://apnews.com/technology; official sitemap fallback: 2",
       "entries_seen": 624,
       "entries_kept": 0,
-      "elapsed_seconds": 1.18,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.62,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Associated Press Science",
@@ -5605,8 +5605,8 @@
       "detail": "listing: HTTPError: 403 Client Error: Forbidden for url: https://apnews.com/science; official sitemap fallback: 2",
       "entries_seen": 624,
       "entries_kept": 0,
-      "elapsed_seconds": 1.03,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.69,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "CNBC Technology",
@@ -5622,8 +5622,8 @@
       "detail": "",
       "entries_seen": 30,
       "entries_kept": 10,
-      "elapsed_seconds": 1.01,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.75,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "WIRED Artificial Intelligence",
@@ -5641,8 +5641,8 @@
       "detail": "",
       "entries_seen": 10,
       "entries_kept": 8,
-      "elapsed_seconds": 0.78,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.53,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "WIRED Science",
@@ -5658,8 +5658,8 @@
       "detail": "",
       "entries_seen": 20,
       "entries_kept": 3,
-      "elapsed_seconds": 1.15,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.46,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Ars Technica Technology Lab",
@@ -5675,8 +5675,8 @@
       "detail": "",
       "entries_seen": 20,
       "entries_kept": 1,
-      "elapsed_seconds": 0.71,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.62,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Ars Technica Science",
@@ -5691,9 +5691,9 @@
       "status": "ok",
       "detail": "",
       "entries_seen": 20,
-      "entries_kept": 1,
-      "elapsed_seconds": 0.82,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_kept": 0,
+      "elapsed_seconds": 0.89,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Ars Technica Tech Policy",
@@ -5708,9 +5708,9 @@
       "status": "ok",
       "detail": "",
       "entries_seen": 20,
-      "entries_kept": 2,
-      "elapsed_seconds": 1.07,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_kept": 4,
+      "elapsed_seconds": 0.94,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "The Verge Technology",
@@ -5726,8 +5726,8 @@
       "detail": "",
       "entries_seen": 10,
       "entries_kept": 6,
-      "elapsed_seconds": 0.88,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.09,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "The Verge Policy",
@@ -5743,8 +5743,8 @@
       "detail": "",
       "entries_seen": 10,
       "entries_kept": 2,
-      "elapsed_seconds": 0.68,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.89,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "TechCrunch Artificial Intelligence",
@@ -5762,8 +5762,8 @@
       "detail": "",
       "entries_seen": 20,
       "entries_kept": 8,
-      "elapsed_seconds": 0.99,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.36,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Axios Technology",
@@ -5781,8 +5781,8 @@
       "detail": "",
       "entries_seen": 100,
       "entries_kept": 8,
-      "elapsed_seconds": 0.93,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.68,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Scientific American",
@@ -5797,9 +5797,9 @@
       "status": "ok",
       "detail": "",
       "entries_seen": 50,
-      "entries_kept": 2,
-      "elapsed_seconds": 0.75,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_kept": 3,
+      "elapsed_seconds": 0.85,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "日本経済新聞 テック",
@@ -5813,10 +5813,10 @@
       "topic_tags": [],
       "status": "ok",
       "detail": "official sitemap fallback: 4; Listing reachable; no collectable article links found",
-      "entries_seen": 2215,
+      "entries_seen": 2218,
       "entries_kept": 0,
-      "elapsed_seconds": 6.46,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 5.88,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Nikkei Asia Technology",
@@ -5831,9 +5831,9 @@
       "status": "ok",
       "detail": "",
       "entries_seen": 50,
-      "entries_kept": 2,
-      "elapsed_seconds": 0.21,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_kept": 1,
+      "elapsed_seconds": 0.33,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "日経クロステック",
@@ -5847,10 +5847,10 @@
       "topic_tags": [],
       "status": "ok",
       "detail": "",
-      "entries_seen": 440,
+      "entries_seen": 441,
       "entries_kept": 8,
-      "elapsed_seconds": 4.4,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 7.34,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "日経バイオテク",
@@ -5867,10 +5867,10 @@
       ],
       "status": "ok",
       "detail": "",
-      "entries_seen": 213,
-      "entries_kept": 6,
-      "elapsed_seconds": 4.04,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_seen": 207,
+      "entries_kept": 7,
+      "elapsed_seconds": 3.97,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "ITmedia NEWS 科学・テクノロジー",
@@ -5886,8 +5886,8 @@
       "detail": "",
       "entries_seen": 30,
       "entries_kept": 0,
-      "elapsed_seconds": 0.76,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.79,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "ITmedia AI+",
@@ -5905,8 +5905,8 @@
       "detail": "",
       "entries_seen": 20,
       "entries_kept": 8,
-      "elapsed_seconds": 2.52,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 2.89,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "MONOist",
@@ -5921,9 +5921,9 @@
       "status": "ok",
       "detail": "",
       "entries_seen": 30,
-      "entries_kept": 9,
-      "elapsed_seconds": 2.23,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_kept": 10,
+      "elapsed_seconds": 2.46,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Focus Taiwan Sci-Tech",
@@ -5937,10 +5937,10 @@
       "topic_tags": [],
       "status": "ok",
       "detail": "",
-      "entries_seen": 35,
-      "entries_kept": 1,
-      "elapsed_seconds": 2.81,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_seen": 45,
+      "entries_kept": 2,
+      "elapsed_seconds": 2.43,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "The Hindu Sci-Tech",
@@ -5956,8 +5956,8 @@
       "detail": "",
       "entries_seen": 60,
       "entries_kept": 8,
-      "elapsed_seconds": 1.27,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.77,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "The Korea Herald Technology",
@@ -5973,8 +5973,8 @@
       "detail": "",
       "entries_seen": 50,
       "entries_kept": 8,
-      "elapsed_seconds": 3.47,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 4.12,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "The Straits Times Technology",
@@ -5989,9 +5989,9 @@
       "status": "ok",
       "detail": "",
       "entries_seen": 52,
-      "entries_kept": 3,
-      "elapsed_seconds": 3.61,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_kept": 0,
+      "elapsed_seconds": 3.78,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Toshiba R&D News",
@@ -6013,8 +6013,8 @@
       "detail": "",
       "entries_seen": 179,
       "entries_kept": 0,
-      "elapsed_seconds": 2.75,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 3.4,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Canon News",
@@ -6034,8 +6034,8 @@
       "detail": "",
       "entries_seen": 310,
       "entries_kept": 8,
-      "elapsed_seconds": 0.17,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.78,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Eisai News",
@@ -6056,7 +6056,7 @@
       "entries_seen": 0,
       "entries_kept": 0,
       "elapsed_seconds": 0.12,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Otsuka Pharmaceutical News",
@@ -6076,8 +6076,8 @@
       "detail": "",
       "entries_seen": 294,
       "entries_kept": 2,
-      "elapsed_seconds": 1.2,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.16,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Shionogi News",
@@ -6097,8 +6097,8 @@
       "detail": "",
       "entries_seen": 280,
       "entries_kept": 0,
-      "elapsed_seconds": 3.69,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 3.95,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Kyowa Kirin News",
@@ -6117,8 +6117,8 @@
       "detail": "official newsroom JSON feed",
       "entries_seen": 755,
       "entries_kept": 0,
-      "elapsed_seconds": 0.19,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.51,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Mitsubishi Heavy Industries News",
@@ -6140,8 +6140,8 @@
       "detail": "",
       "entries_seen": 451,
       "entries_kept": 8,
-      "elapsed_seconds": 0.67,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.57,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Toyota Global Newsroom",
@@ -6161,9 +6161,9 @@
       "status": "ok",
       "detail": "",
       "entries_seen": 50,
-      "entries_kept": 3,
-      "elapsed_seconds": 2.07,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_kept": 2,
+      "elapsed_seconds": 2.13,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Honda Global Newsroom",
@@ -6184,8 +6184,8 @@
       "detail": "",
       "entries_seen": 54,
       "entries_kept": 8,
-      "elapsed_seconds": 0.16,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.67,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "SUBARU News",
@@ -6205,8 +6205,8 @@
       "detail": "HTTPError: 404 Client Error: Not Found for url: https://www.subaru.co.jp/en/news/car.html",
       "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 1.0,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.15,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Nissan Technology News",
@@ -6225,9 +6225,9 @@
       "status": "ok",
       "detail": "",
       "entries_seen": 26,
-      "entries_kept": 0,
-      "elapsed_seconds": 0.22,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "entries_kept": 1,
+      "elapsed_seconds": 0.67,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Aisin News",
@@ -6247,8 +6247,8 @@
       "detail": "",
       "entries_seen": 414,
       "entries_kept": 0,
-      "elapsed_seconds": 0.82,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.1,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Fuji Electric News",
@@ -6269,8 +6269,8 @@
       "detail": "",
       "entries_seen": 102,
       "entries_kept": 0,
-      "elapsed_seconds": 1.91,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 2.03,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Kaneka News",
@@ -6290,8 +6290,8 @@
       "detail": "",
       "entries_seen": 4,
       "entries_kept": 1,
-      "elapsed_seconds": 1.49,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 2.01,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Oji Holdings R&D News",
@@ -6311,8 +6311,8 @@
       "detail": "",
       "entries_seen": 584,
       "entries_kept": 8,
-      "elapsed_seconds": 0.89,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.3,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Sumitomo Electric Technology News",
@@ -6330,11 +6330,11 @@
         "Quantum"
       ],
       "status": "ok",
-      "detail": "official sitemap fallback: 1; Listing reachable; no collectable article links found",
-      "entries_seen": 3365,
-      "entries_kept": 0,
-      "elapsed_seconds": 2.73,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "detail": "",
+      "entries_seen": 1558,
+      "entries_kept": 2,
+      "elapsed_seconds": 3.28,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Panasonic Technology News",
@@ -6356,8 +6356,8 @@
       "detail": "",
       "entries_seen": 198,
       "entries_kept": 8,
-      "elapsed_seconds": 0.5,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 1.48,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "FUJIFILM Holdings News",
@@ -6378,8 +6378,8 @@
       "detail": "",
       "entries_seen": 49,
       "entries_kept": 0,
-      "elapsed_seconds": 0.5,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.49,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     },
     {
       "name": "Ajinomoto Innovation News",
@@ -6398,8 +6398,8 @@
       "detail": "",
       "entries_seen": 93,
       "entries_kept": 4,
-      "elapsed_seconds": 0.56,
-      "last_checked_at": "2026-12-21T18:52:06Z"
+      "elapsed_seconds": 0.8,
+      "last_checked_at": "2026-12-22T21:24:34Z"
     }
   ]
 }
