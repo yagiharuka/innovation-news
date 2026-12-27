@@ -1,19 +1,19 @@
 {
   "schema_version": 3,
-  "updated_at": "2026-12-26T19:40:11Z",
+  "updated_at": "2026-12-27T08:19:25Z",
   "summary": {
     "checked": 305,
-    "succeeded": 264,
-    "failed": 41,
-    "entries_seen": 142374,
-    "entries_kept": 628
+    "succeeded": 261,
+    "failed": 44,
+    "entries_seen": 142350,
+    "entries_kept": 621
   },
   "current_run": {
-    "checked": 298,
-    "succeeded": 257,
-    "failed": 41,
-    "entries_seen": 141980,
-    "entries_kept": 598
+    "checked": 7,
+    "succeeded": 4,
+    "failed": 3,
+    "entries_seen": 370,
+    "entries_kept": 23
   },
   "coverage_summary": {
     "registered": 305,
@@ -137,8 +137,8 @@
       "detail": "",
       "entries_seen": 36,
       "entries_kept": 8,
-      "elapsed_seconds": 0.5,
-      "last_checked_at": "2026-12-20T07:40:36Z"
+      "elapsed_seconds": 0.34,
+      "last_checked_at": "2026-12-27T08:19:25Z"
     },
     {
       "name": "MIT Technology Review",
@@ -1664,12 +1664,12 @@
       "topic_tags": [
         "Fusion Energy"
       ],
-      "status": "ok",
-      "detail": "",
-      "entries_seen": 10,
-      "entries_kept": 8,
-      "elapsed_seconds": 0.84,
-      "last_checked_at": "2026-12-20T07:40:36Z"
+      "status": "error",
+      "detail": "HTTPError: 415 Client Error: Unsupported Media Type for url: https://www.fusionindustryassociation.org/feed/",
+      "entries_seen": 0,
+      "entries_kept": 0,
+      "elapsed_seconds": 0.05,
+      "last_checked_at": "2026-12-27T08:19:25Z"
     },
     {
       "name": "Japan Cabinet Office STI Strategy",
@@ -2443,8 +2443,8 @@
       "detail": "",
       "entries_seen": 40,
       "entries_kept": 8,
-      "elapsed_seconds": 1.21,
-      "last_checked_at": "2026-12-20T07:40:36Z"
+      "elapsed_seconds": 1.03,
+      "last_checked_at": "2026-12-27T08:19:25Z"
     },
     {
       "name": "AAAI Proceedings",
@@ -2459,12 +2459,12 @@
         "Artificial Intelligence",
         "Robotics"
       ],
-      "status": "ok",
-      "detail": "official listing through Jina; original publisher URLs retained; detail_pages=0",
-      "entries_seen": 2,
+      "status": "error",
+      "detail": "https://r.jina.ai/http://ojs.aaai.org/index.php/AAAI/issue/current: HTTPError: 401 Client Error: Unauthorized for url: https://r.jina.ai/http://ojs.aaai.org/index.php/AAAI/issue/current",
+      "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 1.18,
-      "last_checked_at": "2026-12-20T07:40:36Z"
+      "elapsed_seconds": 0.12,
+      "last_checked_at": "2026-12-27T08:19:25Z"
     },
     {
       "name": "日本人工知能学会",
@@ -2479,12 +2479,12 @@
         "Artificial Intelligence",
         "Robotics"
       ],
-      "status": "ok",
-      "detail": "",
-      "entries_seen": 10,
+      "status": "error",
+      "detail": "ConnectTimeout: HTTPSConnectionPool(host='www.ai-gakkai.or.jp', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ai-gakkai.or.jp', port=443) at 0x7fe0bcc6c170>, 'Connection to www.ai-gakkai.or.jp timed out. (connect timeout=8)'))",
+      "entries_seen": 0,
       "entries_kept": 0,
-      "elapsed_seconds": 3.98,
-      "last_checked_at": "2026-12-20T07:40:36Z"
+      "elapsed_seconds": 8.2,
+      "last_checked_at": "2026-12-27T08:19:25Z"
     },
     {
       "name": "3GPP",
@@ -2778,8 +2778,8 @@
       "detail": "official frontend JSON API",
       "entries_seen": 227,
       "entries_kept": 0,
-      "elapsed_seconds": 0.51,
-      "last_checked_at": "2026-12-20T07:40:36Z"
+      "elapsed_seconds": 1.39,
+      "last_checked_at": "2026-12-27T08:19:25Z"
     },
     {
       "name": "TAE Technologies",
@@ -5682,10 +5682,10 @@
       "topic_tags": [],
       "status": "ok",
       "detail": "",
-      "entries_seen": 69,
-      "entries_kept": 6,
-      "elapsed_seconds": 1.7,
-      "last_checked_at": "2026-12-20T07:40:36Z"
+      "entries_seen": 67,
+      "entries_kept": 7,
+      "elapsed_seconds": 2.55,
+      "last_checked_at": "2026-12-27T08:19:25Z"
     },
     {
       "name": "Reuters Technology & Science",
