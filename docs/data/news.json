@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "updated_at": "2026-12-31T18:42:51Z",
-  "updated_at_jst": "2027-01-01T03:42:51+09:00",
+  "updated_at": "2027-01-01T09:45:10Z",
+  "updated_at_jst": "2027-01-01T18:45:10+09:00",
   "source_policy": "Government, official company, established policy institute, major or specialist media, leading scientific publications, and clearly labeled scholarly records from OpenAlex, arXiv, and official scholarly endpoints.",
   "history_windows": {
     "innovation_policy_days": 365,
